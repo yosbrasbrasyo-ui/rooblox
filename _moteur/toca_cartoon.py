@@ -61,35 +61,44 @@ def person(d, x, y, k=1.0, skin=(255, 205, 160), shirt=(60, 140, 255), pants=(50
         rr(d, box(62, -290, 100, -150), 18 * k, top, w=w)
         for dx in (-98, 66):
             d.ellipse(s(*box(dx, -165, dx + 30, -135)), fill=skin, outline=INK, width=w * S)
-    # tête
-    d.ellipse(s(*box(-78, -470, 78, -300)), fill=skin, outline=INK, width=w * S)
+    # tête (grosse, style dessin animé)
+    d.ellipse(s(*box(-100, -545, 100, -300)), fill=skin, outline=INK, width=w * S)
+    d.ellipse(s(*box(-104, -440, -84, -400)), fill=skin, outline=INK, width=int(4 * k * S))
+    d.ellipse(s(*box(84, -440, 104, -400)), fill=skin, outline=INK, width=int(4 * k * S))
     # cheveux
     if host:
-        pts = [P(-82, -400), P(-90, -450), P(-60, -500), P(-30, -488), P(-10, -520), P(20, -492), P(50, -515), P(70, -480), P(92, -440), P(80, -398), P(60, -430), P(-60, -430)]
-        d.polygon([(a * S, b * S) for a, b in pts], fill=(25, 20, 35), outline=INK, width=w * S)
-        d.polygon([(a * S, b * S) for a, b in [P(20, -492), P(50, -515), P(40, -440), P(18, -445)]], fill=PINK)
+        pts = [P(-100, -440), P(-112, -500), P(-80, -560), P(-40, -548), P(-14, -595), P(22, -556), P(60, -588), P(80, -540), P(112, -500), P(100, -440), P(70, -488), P(-70, -488)]
+        d.polygon([(a_ * S, b_ * S) for a_, b_ in pts], fill=(25, 20, 35), outline=INK, width=w * S)
+        d.polygon([(a_ * S, b_ * S) for a_, b_ in [P(22, -556), P(60, -588), P(48, -500), P(20, -505)]], fill=PINK)
     elif cap:
-        d.chord(s(*box(-80, -500, 80, -360)), 180, 360, fill=cap, outline=INK, width=w * S)
-        rr(d, box(-10, -440, 110, -422), 8 * k, cap, w=w)
+        d.chord(s(*box(-104, -575, 104, -410)), 180, 360, fill=cap, outline=INK, width=w * S)
+        rr(d, box(-10, -500, 135, -478), 10 * k, cap, w=w)
     else:
-        d.chord(s(*box(-82, -480, 82, -350)), 180, 360, fill=hair, outline=INK, width=w * S)
-    # yeux
-    for dx in (-34, 34):
-        d.ellipse(s(*box(dx - 17, -412, dx + 17, -374)), fill=WHITE, outline=INK, width=int(3 * k * S))
-        d.ellipse(s(*box(dx - 7, -400, dx + 9, -382)), fill=INK)
+        d.chord(s(*box(-106, -565, 106, -420)), 180, 360, fill=hair, outline=INK, width=w * S)
+        d.polygon([(a_ * S, b_ * S) for a_, b_ in [P(-60, -500), P(-10, -530), P(30, -470), P(-40, -470)]], fill=hair)
+    # yeux (gros, avec reflet)
+    for dx in (-40, 40):
+        d.ellipse(s(*box(dx - 27, -465, dx + 27, -400)), fill=WHITE, outline=INK, width=int(4 * k * S))
+        d.ellipse(s(*box(dx - 12, -446, dx + 14, -418)), fill=INK)
+        d.ellipse(s(*box(dx - 4, -442, dx + 5, -433)), fill=WHITE)
+    if not host:
+        for dx in (-62, 62):
+            d.ellipse(s(*box(dx - 16, -392, dx + 16, -376)), fill=(255, 150, 150))
     if host:  # masque noir + LED roses
-        d.chord(s(*box(-74, -390, 74, -300)), 0, 180, fill=(20, 18, 28), outline=INK, width=w * S)
-        rr(d, box(-74, -370, 74, -346), 8 * k, (20, 18, 28), w=0, outline=None)
-        for dx in (-40, 40):
-            d.line(s(*P(dx - 16, -342), *P(dx + 16, -334)), fill=PINK, width=int(5 * k * S))
-        d.line(s(*P(-56, -418), *P(-14, -424)), fill=INK, width=int(6 * k * S))
-        d.line(s(*P(14, -424), *P(56, -418)), fill=INK, width=int(6 * k * S))
+        d.chord(s(*box(-96, -420, 96, -302)), 0, 180, fill=(20, 18, 28), outline=INK, width=w * S)
+        rr(d, box(-96, -395, 96, -360), 10 * k, (20, 18, 28), w=0, outline=None)
+        for dx in (-46, 46):
+            d.line(s(*P(dx - 20, -352), *P(dx + 20, -342)), fill=PINK, width=int(6 * k * S))
+        d.line(s(*P(-70, -482), *P(-18, -470)), fill=INK, width=int(8 * k * S))
+        d.line(s(*P(18, -470), *P(70, -482)), fill=INK, width=int(8 * k * S))
     elif mood == 'smile':
-        d.arc(s(*box(-28, -370, 28, -330)), 15, 165, fill=INK, width=int(5 * k * S))
+        d.chord(s(*box(-34, -390, 34, -335)), 0, 180, fill=(120, 30, 40), outline=INK, width=int(4 * k * S))
     elif mood == 'sad':
-        d.arc(s(*box(-24, -348, 24, -322)), 200, 340, fill=INK, width=int(5 * k * S))
+        d.arc(s(*box(-28, -370, 28, -335)), 200, 340, fill=INK, width=int(6 * k * S))
+        d.line(s(*P(-66, -482), *P(-20, -472)), fill=INK, width=int(6 * k * S))
+        d.line(s(*P(20, -472), *P(66, -482)), fill=INK, width=int(6 * k * S))
     elif mood == 'wow':
-        d.ellipse(s(*box(-14, -356, 14, -326)), fill=INK)
+        d.ellipse(s(*box(-16, -378, 16, -340)), fill=(120, 30, 40), outline=INK, width=int(4 * k * S))
 
 def shade(c, f): return tuple(max(0, min(255, int(v * f))) for v in c[:3])
 
@@ -104,12 +113,21 @@ def bg_studio(im):
     d = ImageDraw.Draw(im)
     for i in range(H):
         t = i / H
-        d.line(s(0, i, W, i), fill=(int(70 + 40 * t), int(30 + 10 * t), int(150 - 40 * t)))
+        d.line(s(0, i, W, i), fill=(int(48 + 22 * t), int(20 + 8 * t), int(110 - 30 * t)))
+    glow = Image.new('RGBA', im.size, (0, 0, 0, 0)); g = ImageDraw.Draw(glow)
+    g.ellipse(s(W * 0.2, -200, W * 0.8, H * 0.9), fill=(150, 80, 255, 90))
+    glow = glow.filter(ImageFilter.GaussianBlur(160 * S)); im.alpha_composite(glow)
+    d = ImageDraw.Draw(im)
+    rnd = random.Random(7)
+    for _ in range(40):
+        x, y, r = rnd.uniform(0, W), rnd.uniform(0, H * 0.8), rnd.uniform(2, 6)
+        d.ellipse(s(x - r, y - r, x + r, y + r), fill=(190, 150, 255))
+    beams = Image.new('RGBA', im.size, (0, 0, 0, 0)); bd = ImageDraw.Draw(beams)
+    for x0 in (300, 1620):
+        bd.polygon(s(x0 - 40, -10, x0 + 40, -10, x0 + 260, H, x0 - 260, H), fill=(170, 120, 255, 45))
+    im.alpha_composite(beams.filter(ImageFilter.GaussianBlur(12 * S))); d = ImageDraw.Draw(im)
     cx, cy = W / 2, H * 0.62
-    for a in range(0, 360, 15):
-        r1 = math.radians(a); r2 = math.radians(a + 7)
-        d.polygon(s(cx, cy, cx + 2000 * math.cos(r1), cy + 2000 * math.sin(r1), cx + 2000 * math.cos(r2), cy + 2000 * math.sin(r2)), fill=(110, 55, 190))
-    d.ellipse(s(cx - 520, cy + 200, cx + 520, cy + 330), fill=(60, 25, 110))
+    d.ellipse(s(cx - 520, cy + 200, cx + 520, cy + 330), fill=(40, 18, 85))
     d.ellipse(s(cx - 480, cy + 215, cx + 480, cy + 315), outline=YEL, width=6 * S)
 
 def bolt(d, x, y, k=1.0):
