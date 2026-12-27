@@ -1,0 +1,21 @@
+LISTE DES MUSIQUES — « Roblox : sur 10 $ dépensés, le créateur touche 2 $ » (durée 14:39)
+Toutes viennent de la Bibliothèque audio YouTube, licence « Attribution non requise ».
+Volume très léger : environ 29 dB sous la voix (baissée de 40 % le 19/12), et encore 6 dB de moins quand tu parles.
+Fondu d'entrée 0,3 s, fondu de sortie 0,6 s à chaque passage. Mix final −14 LUFS, crête vraie −3,8 dBTP.
+Les intros, l'abonnement et l'outro gardent la musique de ton pack (pas listée ici).
+
+DE       À        TITRE                  ARTISTE                          (départ dans le morceau)
+0:00.0   0:29.8   Once Upon A Time       The Grey Room / Density & Time   0 s
+0:31.9   1:41.1   Rubberband             The Grey Room / Density & Time   0 s
+1:41.1   2:29.5   Once Upon A Time       The Grey Room / Density & Time   40 s
+2:33.8   4:31.8   Rubberband             The Grey Room / Density & Time   60 s
+4:31.8   5:19.3   Mirror Mirror          Anno Domini Beats                0 s
+5:19.3   7:10.8   Rubberband             The Grey Room / Density & Time   70 s
+7:10.8   8:07.5   Mirror Mirror          Anno Domini Beats                70 s
+8:13.5   9:17.7   Once Upon A Time       The Grey Room / Density & Time   0 s
+9:17.7   10:18.5  Mirror Mirror          Anno Domini Beats                0 s
+10:18.5  12:01.1  Death Duel             Alex Jones / Xander Jones        0 s
+12:01.1  13:29.2  Once Upon A Time       The Grey Room / Density & Time   70 s
+13:29.2  14:07.2  Rubberband             The Grey Room / Density & Time   120 s
+
+Fichiers : dossier MUSIQUE/ (les 4 MP3 que tu m'as envoyés).

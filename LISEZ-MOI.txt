@@ -1,0 +1,10 @@
+REDPOULL — ROBLOX : ce qu'il y a dans ce dossier
+1. SCRIPT_SOURCE.md          script minuté complet (voix + ce qu'on voit + musique)
+2. SCRIPT_ELEVENLABS.txt     voix de la vidéo longue, d'un seul bloc → à coller dans ElevenLabs
+3. SHORTS_ELEVENLABS.txt     voix des 8 Shorts (un bloc par Short)
+4. SHORTS_TEXTES.md          les 8 Shorts avec ce qu'on voit
+5. SOURCES.md                chaque chiffre, son statut et son lien (+ ce qui a été corrigé)
+6. KIT_MISE_EN_LIGNE.md      titres, description, chapitres provisoires, tags, commentaire, réglages
+7. MINIATURES/               3 miniatures 1280×720 pour le test A/B
+8. A_FILMER_PAR_TOI.md       les plans de jeu à capturer
+Ordre : relis SOURCES (points ⚠️) → voix ElevenLabs → captures → tu m'envoies le mp3 + les captures → je monte.

@@ -1,0 +1,105 @@
+{
+ "_sources": "VOITURE=83dd6472 (paysage 1560x720) · COMBAT=8da1fa31 et PECHE=f5b4cc55 (vertical, jeu dans la bande 720x332 à y=614) · ACCUEIL=f5b4cc55 0-32 s et db0921c5 0-12 s",
+ "clip:village": {
+  "f": "video10min.mp4",
+  "t": 300.0,
+  "d": 6.0,
+  "crop": "410:230:44:425",
+  "ocr": "fr"
+ },
+ "clip:tour": {
+  "f": "83dd6472-7200.mp4",
+  "t": 21.0,
+  "d": 6.0,
+  "crop": "1040:585:260:60"
+ },
+ "clip:cafe": {
+  "f": "video10min.mp4",
+  "t": 541.0,
+  "d": 6.0,
+  "crop": "352:196:90:440",
+  "ocr": "fr"
+ },
+ "clip:arene": {
+  "f": "8da1fa31-7202.mp4",
+  "t": 60.0,
+  "d": 6.0,
+  "crop": "590:332:65:614"
+ },
+ "clip:chambre": {
+  "f": "f5b4cc55-7203.mp4",
+  "t": 58.0,
+  "d": 6.0,
+  "crop": "590:332:65:614"
+ },
+ "clip:champ": {
+  "f": "video10min.mp4",
+  "t": 135.0,
+  "d": 6.0,
+  "crop": "410:230:44:425"
+ },
+ "clip:boutique": {
+  "f": "video10min.mp4",
+  "t": 122.0,
+  "d": 3.0,
+  "crop": "410:230:44:425"
+ },
+ "clip:obby": {
+  "f": "f5b4cc55-7203.mp4",
+  "t": 2.0,
+  "d": 6.0,
+  "crop": "720:405:0:420"
+ },
+ "bank:gratte_ciel": {
+  "f": "83dd6472-7200.mp4",
+  "t": 29.0,
+  "d": 6.0,
+  "crop": "1040:585:260:60"
+ },
+ "bank:gratte_ciel_2": {
+  "f": "83dd6472-7200.mp4",
+  "t": 38.0,
+  "d": 6.0,
+  "crop": "1040:585:260:60"
+ },
+ "bank:maison": {
+  "f": "83dd6472-7200.mp4",
+  "t": 60.0,
+  "d": 6.0,
+  "crop": "1040:585:260:60"
+ },
+ "bank:concert_neon": {
+  "f": "8da1fa31-7202.mp4",
+  "t": 52.0,
+  "d": 6.0,
+  "crop": "590:332:65:614"
+ },
+ "bank:arene": {
+  "f": "video10min.mp4",
+  "t": 280.0,
+  "d": 6.0,
+  "crop": "410:230:44:425"
+ },
+ "bank:construction": {
+  "f": "video10min.mp4",
+  "t": 558.0,
+  "d": 4.0,
+  "crop": "352:196:90:440",
+  "ocr": "fr"
+ },
+ "bank:magasin": {
+  "f": "8da1fa31-7202.mp4",
+  "t": 11.0,
+  "d": 7.5,
+  "crop": "590:332:80:614"
+ },
+ "bank:ecole": {
+  "f": "db0921c5-7199.mp4",
+  "t": 0.5,
+  "d": 6.0,
+  "crop": "1080:608:0:640"
+ },
+ "_note": "combat 8da1fa31 : NE PAS utiliser 19-24 s (carte et appli perso à l'écran)",
+ "_note2": "video10min : NE PAS utiliser 0-75 s (création de compte), 180-235 s (visage réel, estimation de l'âge)",
+ "_note3": "video10min 475-490 s et 600-640 s : panneau du salon avec le pseudo du joueur, ne pas utiliser"
+}

@@ -1,0 +1,17 @@
+# Fichiers produits (se refont avec le moteur)
+RENDUS/
+SHORTS/
+SHORTS_ROBLOX_19.zip
+APERCUS/
+__pycache__/
+*.pyc
+
+# Gardés hors du dépôt public en attendant ta réponse
+# (enregistrements perso, extraits d'autres créateurs, musiques)
+GAMEPLAY/*.mp4
+BANQUE_SCENES/*.mp4
+MUSIQUE/*.mp3
+
+# Secrets
+.env
+.env.*

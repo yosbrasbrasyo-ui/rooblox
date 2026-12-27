@@ -1,0 +1,13 @@
+A1_jardin job_7a6ea763-e3c5-4c4e-8055-94d1ec56d9b9
+A2_coffre job_dd7f103c-79fd-41f4-835e-1ae82b95130d
+A3_casino job_4a339d4e-2a15-487c-9ff0-b3cb94dd71a8
+A4_mine job_72a82299-cfa9-413b-968a-ba4bae5e134e
+A5_createur_fusee job_0b09fc59-9cfd-40f2-8bbe-966668fa7ecc
+A6_chapeau job_f89357c2-befb-419e-88cf-28a56776fa3f
+A7_cadeau_virus job_929ccf32-48f4-4dc3-8282-437b9e5ee579
+A8_tablette job_ddd840df-ebd4-4e05-90e2-43c7c88b0d61
+A9_machine job_a3fb1302-2b17-4fb7-bc5d-2afa4f45b44a
+A10_lever_soleil job_7143c67b-2dcd-4e66-88c3-d1b9238d43db
+A6_chapeau_v2 job_99e8fd98-bd2c-40dd-bba3-a3b9e6035cf9
+A1_jardin_v2 job_2344e613-a7d2-49c3-8adf-c0cff1224bde
+A3_casino_v2 job_f613ebea-9ef2-42d8-9510-3124a77b9c1b

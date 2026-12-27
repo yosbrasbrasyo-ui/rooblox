@@ -1,0 +1,12409 @@
+{
+"src": "/root/.claude/uploads/7b536bcd-7bac-5ccf-a31e-476df304ed23/1b5a4626-ElevenLabs_2026-12-19T17_24_50_Blazie_s50_sim75_v4.mp3",
+"beats": [
+{
+"id": "01_01",
+"block": "VOIX_01",
+"text": "Juin deux mille vingt-cinq.",
+"ss": 0.0,
+"to": 0.955,
+"words": [
+[
+"juin",
+0.0
+],
+[
+"deux",
+0.38
+],
+[
+"mille",
+0.38
+],
+[
+"vingt",
+0.38
+],
+[
+"cinq",
+0.38
+]
+]
+},
+{
+"id": "01_02",
+"block": "VOIX_01",
+"text": "Un jeu Roblox où tu plantes des carottes bat le record de Fortnite : vingt et un virgule six millions de joueurs connectés en même temps.",
+"ss": 1.885,
+"to": 9.645,
+"words": [
+[
+"un",
+0.015
+],
+[
+"jeu",
+0.195
+],
+[
+"roblox",
+0.355
+],
+[
+"où",
+0.835
+],
+[
+"tu",
+1.035
+],
+[
+"plantes",
+1.155
+],
+[
+"des",
+1.435
+],
+[
+"carottes",
+1.555
+],
+[
+"bat",
+2.215
+],
+[
+"le",
+2.335
+],
+[
+"record",
+2.495
+],
+[
+"de",
+2.815
+],
+[
+"fortnite",
+2.975
+],
+[
+"vingt",
+4.235
+],
+[
+"et",
+4.235
+],
+[
+"un",
+4.235
+],
+[
+"virgule",
+4.755
+],
+[
+"six",
+4.755
+],
+[
+"millions",
+5.275
+],
+[
+"de",
+5.535
+],
+[
+"joueurs",
+5.735
+],
+[
+"connectés",
+6.055
+],
+[
+"en",
+6.555
+],
+[
+"même",
+6.755
+],
+[
+"temps",
+6.995
+]
+]
+},
+{
+"id": "01_03",
+"block": "VOIX_01",
+"text": "Et derrière ce jeu, au départ, il y a un ado de seize ans.",
+"ss": 9.645,
+"to": 13.477,
+"words": [
+[
+"et",
+0.095
+],
+[
+"derrière",
+0.175
+],
+[
+"ce",
+0.355
+],
+[
+"jeu",
+0.635
+],
+[
+"au",
+1.155
+],
+[
+"départ",
+1.215
+],
+[
+"il",
+2.095
+],
+[
+"y",
+2.215
+],
+[
+"a",
+2.295
+],
+[
+"un",
+2.335
+],
+[
+"ado",
+2.475
+],
+[
+"de",
+2.675
+],
+[
+"seize",
+2.835
+],
+[
+"ans",
+3.115
+]
+]
+},
+{
+"id": "01_04",
+"block": "VOIX_01",
+"text": "Alors tu te dis : sur Roblox, n'importe quel créateur peut devenir riche.",
+"ss": 13.477,
+"to": 17.849,
+"words": [
+[
+"alors",
+0.003
+],
+[
+"tu",
+0.183
+],
+[
+"te",
+0.383
+],
+[
+"dis",
+0.543
+],
+[
+"sur",
+1.343
+],
+[
+"roblox",
+1.483
+],
+[
+"n",
+2.323
+],
+[
+"importe",
+2.443
+],
+[
+"quel",
+2.623
+],
+[
+"créateur",
+2.903
+],
+[
+"peut",
+3.303
+],
+[
+"devenir",
+3.483
+],
+[
+"riche",
+3.743
+]
+]
+},
+{
+"id": "01_05",
+"block": "VOIX_01",
+"text": "Mais pose-toi une seule question.",
+"ss": 17.849,
+"to": 19.774,
+"words": [
+[
+"mais",
+0.131
+],
+[
+"pose",
+0.391
+],
+[
+"toi",
+0.651
+],
+[
+"une",
+0.851
+],
+[
+"seule",
+1.151
+],
+[
+"question",
+1.351
+]
+]
+},
+{
+"id": "01_06",
+"block": "VOIX_01",
+"text": "Quand un joueur dépense dix dollars en Robux…",
+"ss": 20.288,
+"to": 22.61,
+"words": [
+[
+"quand",
+0.012
+],
+[
+"un",
+0.092
+],
+[
+"joueur",
+0.312
+],
+[
+"dépense",
+0.592
+],
+[
+"dix",
+0.952
+],
+[
+"dollars",
+1.232
+],
+[
+"en",
+1.512
+],
+[
+"robux",
+1.732
+]
+]
+},
+{
+"id": "01_07",
+"block": "VOIX_01",
+"text": "combien arrivent vraiment dans la poche du créateur du jeu, en argent réel ?",
+"ss": 23.047,
+"to": 27.401,
+"words": [
+[
+"combien",
+-0.007
+],
+[
+"arrivent",
+0.473
+],
+[
+"vraiment",
+0.653
+],
+[
+"dans",
+1.153
+],
+[
+"la",
+1.353
+],
+[
+"poche",
+1.473
+],
+[
+"du",
+1.693
+],
+[
+"créateur",
+1.813
+],
+[
+"du",
+2.193
+],
+[
+"jeu",
+2.373
+],
+[
+"en",
+2.953
+],
+[
+"argent",
+3.053
+],
+[
+"réel",
+3.313
+]
+]
+},
+{
+"id": "01_08",
+"block": "VOIX_01",
+"text": "La réponse va te piquer.",
+"ss": 27.401,
+"to": 29.05,
+"words": [
+[
+"la",
+-0.021
+],
+[
+"réponse",
+0.159
+],
+[
+"va",
+0.499
+],
+[
+"te",
+1.019
+],
+[
+"piquer",
+1.179
+]
+]
+},
+{
+"id": "02_01",
+"block": "VOIX_02",
+"text": "Dans cette vidéo, je te montre trois choses.",
+"ss": 29.05,
+"to": 31.927,
+"words": [
+[
+"dans",
+-0.15
+],
+[
+"cette",
+0.65
+],
+[
+"vidéo",
+0.83
+],
+[
+"je",
+1.49
+],
+[
+"te",
+1.59
+],
+[
+"montre",
+1.73
+],
+[
+"trois",
+1.93
+],
+[
+"choses",
+2.31
+]
+]
+},
+{
+"id": "02_02",
+"block": "VOIX_02",
+"text": "Un : le calcul exact de ce que touche un créateur Roblox.",
+"ss": 32.237,
+"to": 36.294,
+"words": [
+[
+"un",
+0.143
+],
+[
+"le",
+0.823
+],
+[
+"calcul",
+0.823
+],
+[
+"exact",
+1.043
+],
+[
+"de",
+1.743
+],
+[
+"ce",
+2.063
+],
+[
+"que",
+2.183
+],
+[
+"touche",
+2.323
+],
+[
+"un",
+2.603
+],
+[
+"créateur",
+2.703
+],
+[
+"roblox",
+3.063
+]
+]
+},
+{
+"id": "02_03",
+"block": "VOIX_02",
+"text": "Deux : la bourse cachée dans la boutique, où des objets virtuels se revendent au prix d'une voiture.",
+"ss": 36.294,
+"to": 42.238,
+"words": [
+[
+"deux",
+-0.014
+],
+[
+"la",
+0.826
+],
+[
+"bourse",
+0.906
+],
+[
+"cachée",
+1.206
+],
+[
+"dans",
+1.726
+],
+[
+"la",
+1.826
+],
+[
+"boutique",
+1.946
+],
+[
+"où",
+2.596
+],
+[
+"des",
+2.806
+],
+[
+"objets",
+2.926
+],
+[
+"virtuels",
+3.206
+],
+[
+"se",
+3.766
+],
+[
+"revendent",
+3.966
+],
+[
+"au",
+4.426
+],
+[
+"prix",
+4.566
+],
+[
+"d",
+4.746
+],
+[
+"une",
+4.846
+],
+[
+"voiture",
+4.926
+]
+]
+},
+{
+"id": "02_04",
+"block": "VOIX_02",
+"text": "Trois : pourquoi, en deux mille vingt-six, la machine commence à tomber.",
+"ss": 42.238,
+"to": 46.358,
+"words": [
+[
+"trois",
+-0.038
+],
+[
+"pourquoi",
+0.842
+],
+[
+"en",
+1.462
+],
+[
+"deux",
+1.582
+],
+[
+"mille",
+1.582
+],
+[
+"vingt",
+1.582
+],
+[
+"six",
+1.582
+],
+[
+"la",
+2.782
+],
+[
+"machine",
+2.882
+],
+[
+"commence",
+3.182
+],
+[
+"à",
+3.502
+],
+[
+"tomber",
+3.682
+]
+]
+},
+{
+"id": "02_05",
+"block": "VOIX_02",
+"text": "On suit l'argent.",
+"ss": 46.885,
+"to": 47.813,
+"words": [
+[
+"on",
+0.015
+],
+[
+"suit",
+0.155
+],
+[
+"l",
+0.395
+],
+[
+"argent",
+0.535
+]
+]
+},
+{
+"id": "02_06",
+"block": "VOIX_02",
+"text": "D'abord, un truc important.",
+"ss": 48.292,
+"to": 49.774,
+"words": [
+[
+"d",
+-0.012
+],
+[
+"abord",
+0.148
+],
+[
+"un",
+0.688
+],
+[
+"truc",
+0.728
+],
+[
+"important",
+0.888
+]
+]
+},
+{
+"id": "02_07",
+"block": "VOIX_02",
+"text": "Roblox, ce n'est pas un jeu.",
+"ss": 50.123,
+"to": 51.814,
+"words": [
+[
+"roblox",
+0.037
+],
+[
+"ce",
+0.677
+],
+[
+"n",
+0.937
+],
+[
+"est",
+0.997
+],
+[
+"pas",
+1.057
+],
+[
+"un",
+1.197
+],
+[
+"jeu",
+1.397
+]
+]
+},
+{
+"id": "02_08",
+"block": "VOIX_02",
+"text": "C'est une plateforme.",
+"ss": 51.814,
+"to": 53.367,
+"words": [
+[
+"c",
+0.246
+],
+[
+"est",
+0.366
+],
+[
+"une",
+0.406
+],
+[
+"plateforme",
+0.566
+]
+]
+},
+{
+"id": "02_09",
+"block": "VOIX_02",
+"text": "Un peu comme YouTube, mais pour les jeux vidéo.",
+"ss": 53.367,
+"to": 55.55,
+"words": [
+[
+"un",
+0.013
+],
+[
+"peu",
+0.173
+],
+[
+"comme",
+0.273
+],
+[
+"youtube",
+0.473
+],
+[
+"mais",
+1.173
+],
+[
+"pour",
+1.313
+],
+[
+"les",
+1.473
+],
+[
+"jeux",
+1.593
+],
+[
+"vidéo",
+1.733
+]
+]
+},
+{
+"id": "02_10",
+"block": "VOIX_02",
+"text": "N'importe qui peut créer un jeu, le publier gratuitement, et faire payer des objets à l'intérieur.",
+"ss": 55.55,
+"to": 61.446,
+"words": [
+[
+"n",
+-0.15
+],
+[
+"importe",
+0.61
+],
+[
+"qui",
+0.85
+],
+[
+"peut",
+1.19
+],
+[
+"créer",
+1.35
+],
+[
+"un",
+1.63
+],
+[
+"jeu",
+1.87
+],
+[
+"le",
+2.41
+],
+[
+"publier",
+2.51
+],
+[
+"gratuitement",
+2.89
+],
+[
+"et",
+3.81
+],
+[
+"faire",
+3.95
+],
+[
+"payer",
+4.11
+],
+[
+"des",
+4.33
+],
+[
+"objets",
+4.53
+],
+[
+"à",
+4.87
+],
+[
+"l",
+4.99
+],
+[
+"intérieur",
+5.03
+]
+]
+},
+{
+"id": "02_11",
+"block": "VOIX_02",
+"text": "Et il y en a des millions.",
+"ss": 61.446,
+"to": 62.89,
+"words": [
+[
+"et",
+0.034
+],
+[
+"il",
+0.174
+],
+[
+"y",
+0.314
+],
+[
+"en",
+0.454
+],
+[
+"a",
+0.514
+],
+[
+"des",
+0.614
+],
+[
+"millions",
+0.794
+]
+]
+},
+{
+"id": "02_12",
+"block": "VOIX_02",
+"text": "Roblox ne dit même pas « jeux » : il dit « expériences ».",
+"ss": 63.281,
+"to": 66.698,
+"words": [
+[
+"roblox",
+0.059
+],
+[
+"ne",
+0.479
+],
+[
+"dit",
+0.619
+],
+[
+"même",
+0.779
+],
+[
+"pas",
+0.939
+],
+[
+"jeux",
+1.639
+],
+[
+"il",
+2.059
+],
+[
+"dit",
+2.239
+],
+[
+"expériences",
+3.259
+]
+]
+},
+{
+"id": "02_13",
+"block": "VOIX_02",
+"text": "La monnaie, ce sont les Robux.",
+"ss": 67.334,
+"to": 69.492,
+"words": [
+[
+"la",
+-0.014
+],
+[
+"monnaie",
+0.166
+],
+[
+"ce",
+0.746
+],
+[
+"sont",
+0.906
+],
+[
+"les",
+1.066
+],
+[
+"robux",
+1.226
+]
+]
+},
+{
+"id": "02_14",
+"block": "VOIX_02",
+"text": "Le joueur achète des Robux avec de l'argent réel.",
+"ss": 69.492,
+"to": 72.567,
+"words": [
+[
+"le",
+-0.092
+],
+[
+"joueur",
+0.168
+],
+[
+"achète",
+0.508
+],
+[
+"des",
+0.968
+],
+[
+"robux",
+1.128
+],
+[
+"avec",
+1.448
+],
+[
+"de",
+1.788
+],
+[
+"l",
+1.988
+],
+[
+"argent",
+2.068
+],
+[
+"réel",
+2.228
+]
+]
+},
+{
+"id": "02_15",
+"block": "VOIX_02",
+"text": "Il les dépense dans les jeux.",
+"ss": 72.567,
+"to": 74.131,
+"words": [
+[
+"il",
+-0.047
+],
+[
+"les",
+0.133
+],
+[
+"dépense",
+0.273
+],
+[
+"dans",
+0.633
+],
+[
+"les",
+0.793
+],
+[
+"jeux",
+0.933
+]
+]
+},
+{
+"id": "02_16",
+"block": "VOIX_02",
+"text": "Et le créateur du jeu récupère une partie de ces Robux.",
+"ss": 74.131,
+"to": 77.528,
+"words": [
+[
+"et",
+0.009
+],
+[
+"le",
+0.129
+],
+[
+"créateur",
+0.249
+],
+[
+"du",
+0.629
+],
+[
+"jeu",
+0.829
+],
+[
+"récupère",
+1.049
+],
+[
+"une",
+1.769
+],
+[
+"partie",
+1.909
+],
+[
+"de",
+2.189
+],
+[
+"ces",
+2.389
+],
+[
+"robux",
+2.529
+]
+]
+},
+{
+"id": "02_17",
+"block": "VOIX_02",
+"text": "Et l'argent est énorme.",
+"ss": 77.528,
+"to": 79.408,
+"words": [
+[
+"et",
+-0.008
+],
+[
+"l",
+0.172
+],
+[
+"argent",
+0.272
+],
+[
+"est",
+0.532
+],
+[
+"énorme",
+0.832
+]
+]
+},
+{
+"id": "02_18",
+"block": "VOIX_02",
+"text": "En deux mille vingt-cinq, les joueurs ont acheté pour six virgule huit milliards de dollars de Robux.",
+"ss": 79.408,
+"to": 85.087,
+"words": [
+[
+"en",
+0.012
+],
+[
+"deux",
+0.172
+],
+[
+"mille",
+0.172
+],
+[
+"vingt",
+0.172
+],
+[
+"cinq",
+0.172
+],
+[
+"les",
+1.292
+],
+[
+"joueurs",
+1.492
+],
+[
+"ont",
+1.792
+],
+[
+"acheté",
+1.952
+],
+[
+"pour",
+2.252
+],
+[
+"six",
+2.492
+],
+[
+"virgule",
+2.872
+],
+[
+"huit",
+2.872
+],
+[
+"milliards",
+3.572
+],
+[
+"de",
+3.972
+],
+[
+"dollars",
+4.272
+],
+[
+"de",
+4.552
+],
+[
+"robux",
+4.732
+]
+]
+},
+{
+"id": "02_19",
+"block": "VOIX_02",
+"text": "Roblox a déclaré quatre virgule neuf milliards de dollars de chiffre d'affaires.",
+"ss": 85.087,
+"to": 89.404,
+"words": [
+[
+"roblox",
+-0.007
+],
+[
+"a",
+0.553
+],
+[
+"déclaré",
+0.753
+],
+[
+"quatre",
+1.213
+],
+[
+"virgule",
+1.573
+],
+[
+"neuf",
+1.573
+],
+[
+"milliards",
+2.293
+],
+[
+"de",
+2.693
+],
+[
+"dollars",
+2.953
+],
+[
+"de",
+3.213
+],
+[
+"chiffre",
+3.553
+],
+[
+"d",
+3.713
+],
+[
+"affaires",
+3.833
+]
+]
+},
+{
+"id": "02_20",
+"block": "VOIX_02",
+"text": "Et en août deux mille vingt-cinq, la plateforme a atteint quarante-sept virgule quatre millions de joueurs connectés en même temps.",
+"ss": 89.404,
+"to": 96.688,
+"words": [
+[
+"et",
+-0.124
+],
+[
+"en",
+0.396
+],
+[
+"août",
+0.556
+],
+[
+"deux",
+0.716
+],
+[
+"mille",
+0.716
+],
+[
+"vingt",
+0.716
+],
+[
+"cinq",
+0.716
+],
+[
+"la",
+1.816
+],
+[
+"plateforme",
+2.036
+],
+[
+"a",
+2.556
+],
+[
+"atteint",
+2.716
+],
+[
+"quarante",
+2.996
+],
+[
+"sept",
+2.996
+],
+[
+"virgule",
+3.696
+],
+[
+"quatre",
+3.696
+],
+[
+"millions",
+4.416
+],
+[
+"de",
+4.896
+],
+[
+"joueurs",
+5.156
+],
+[
+"connectés",
+5.496
+],
+[
+"en",
+5.996
+],
+[
+"même",
+6.196
+],
+[
+"temps",
+6.456
+]
+]
+},
+{
+"id": "02_21",
+"block": "VOIX_02",
+"text": "La question, c'est : qui récupère cet argent ?",
+"ss": 96.688,
+"to": 99.775,
+"words": [
+[
+"la",
+-0.048
+],
+[
+"question",
+0.132
+],
+[
+"c",
+0.432
+],
+[
+"est",
+0.792
+],
+[
+"qui",
+0.892
+],
+[
+"récupère",
+1.532
+],
+[
+"cet",
+2.032
+],
+[
+"argent",
+2.252
+]
+]
+},
+{
+"id": "02_22",
+"block": "VOIX_02",
+"text": "Selon l'enquête de People Make Games, en deux mille vingt et un, le site de Roblox avait une page qui disait en gros aux enfants : crée n'importe quoi, touche des millions de joueurs, et gagne beaucoup d'argent.",
+"ss": 99.775,
+"to": 111.165,
+"words": [
+[
+"selon",
+0.025
+],
+[
+"l",
+0.365
+],
+[
+"enquête",
+0.465
+],
+[
+"de",
+0.705
+],
+[
+"people",
+0.885
+],
+[
+"make",
+1.125
+],
+[
+"games",
+1.405
+],
+[
+"en",
+2.225
+],
+[
+"deux",
+2.265
+],
+[
+"mille",
+2.265
+],
+[
+"vingt",
+2.265
+],
+[
+"et",
+2.265
+],
+[
+"un",
+2.265
+],
+[
+"le",
+3.445
+],
+[
+"site",
+3.505
+],
+[
+"de",
+3.725
+],
+[
+"roblox",
+3.865
+],
+[
+"avait",
+4.325
+],
+[
+"une",
+4.565
+],
+[
+"page",
+4.765
+],
+[
+"qui",
+5.005
+],
+[
+"disait",
+5.165
+],
+[
+"en",
+5.485
+],
+[
+"gros",
+5.585
+],
+[
+"aux",
+5.825
+],
+[
+"enfants",
+6.005
+],
+[
+"crée",
+6.675
+],
+[
+"n",
+7.065
+],
+[
+"importe",
+7.225
+],
+[
+"quoi",
+7.405
+],
+[
+"touche",
+8.225
+],
+[
+"des",
+8.385
+],
+[
+"millions",
+8.525
+],
+[
+"de",
+8.845
+],
+[
+"joueurs",
+9.045
+],
+[
+"et",
+9.485
+],
+[
+"gagne",
+9.865
+],
+[
+"beaucoup",
+10.105
+],
+[
+"d",
+10.465
+],
+[
+"argent",
+10.625
+]
+]
+},
+{
+"id": "02_23",
+"block": "VOIX_02",
+"text": "Les tutoriels officiels parlaient de monétisation.",
+"ss": 111.165,
+"to": 114.173,
+"words": [
+[
+"les",
+-0.005
+],
+[
+"tutoriels",
+0.155
+],
+[
+"officiels",
+0.575
+],
+[
+"parlaient",
+1.135
+],
+[
+"de",
+1.555
+],
+[
+"monétisation",
+1.715
+]
+]
+},
+{
+"id": "02_24",
+"block": "VOIX_02",
+"text": "Les vidéos mettaient en avant de jeunes développeurs Roblox qui avaient réussi.",
+"ss": 114.173,
+"to": 117.972,
+"words": [
+[
+"les",
+-0.033
+],
+[
+"vidéos",
+0.147
+],
+[
+"mettaient",
+0.487
+],
+[
+"en",
+0.827
+],
+[
+"avant",
+0.967
+],
+[
+"de",
+1.207
+],
+[
+"jeunes",
+1.387
+],
+[
+"développeurs",
+1.607
+],
+[
+"roblox",
+2.147
+],
+[
+"qui",
+2.627
+],
+[
+"avaient",
+2.807
+],
+[
+"réussi",
+2.987
+]
+]
+},
+{
+"id": "02_25",
+"block": "VOIX_02",
+"text": "Et même le site éducatif de Roblox, destiné aux enseignants, proposait un cours pour apprendre à gagner de l'argent sur Roblox.",
+"ss": 117.972,
+"to": 125.493,
+"words": [
+[
+"et",
+0.148
+],
+[
+"même",
+0.268
+],
+[
+"le",
+0.528
+],
+[
+"site",
+0.708
+],
+[
+"éducatif",
+0.948
+],
+[
+"de",
+1.568
+],
+[
+"roblox",
+1.748
+],
+[
+"destiné",
+2.428
+],
+[
+"aux",
+2.928
+],
+[
+"enseignants",
+3.068
+],
+[
+"proposait",
+3.928
+],
+[
+"un",
+4.368
+],
+[
+"cours",
+4.528
+],
+[
+"pour",
+4.768
+],
+[
+"apprendre",
+4.988
+],
+[
+"à",
+5.368
+],
+[
+"gagner",
+5.508
+],
+[
+"de",
+5.788
+],
+[
+"l",
+5.948
+],
+[
+"argent",
+6.048
+],
+[
+"sur",
+6.248
+],
+[
+"roblox",
+6.468
+]
+]
+},
+{
+"id": "02_26",
+"block": "VOIX_02",
+"text": "Le message pour un gamin de dix ans est clair : toi aussi, tu peux devenir riche.",
+"ss": 125.493,
+"to": 130.676,
+"words": [
+[
+"le",
+0.007
+],
+[
+"message",
+0.147
+],
+[
+"pour",
+0.447
+],
+[
+"un",
+0.687
+],
+[
+"gamin",
+0.827
+],
+[
+"de",
+1.027
+],
+[
+"dix",
+1.187
+],
+[
+"ans",
+1.447
+],
+[
+"est",
+1.607
+],
+[
+"clair",
+1.787
+],
+[
+"toi",
+2.687
+],
+[
+"aussi",
+2.947
+],
+[
+"tu",
+3.647
+],
+[
+"peux",
+3.727
+],
+[
+"devenir",
+3.887
+],
+[
+"riche",
+4.167
+]
+]
+},
+{
+"id": "02_27",
+"block": "VOIX_02",
+"text": "Mais attends.",
+"ss": 130.676,
+"to": 131.654,
+"words": [
+[
+"mais",
+0.024
+],
+[
+"attends",
+0.204
+]
+]
+},
+{
+"id": "02_28",
+"block": "VOIX_02",
+"text": "Toujours selon People Make Games, quelques semaines après leur enquête, cette page a été discrètement retirée du site.",
+"ss": 131.654,
+"to": 137.967,
+"words": [
+[
+"toujours",
+-0.034
+],
+[
+"selon",
+0.246
+],
+[
+"people",
+0.606
+],
+[
+"make",
+0.866
+],
+[
+"games",
+1.126
+],
+[
+"quelques",
+2.006
+],
+[
+"semaines",
+2.146
+],
+[
+"après",
+2.566
+],
+[
+"leur",
+2.786
+],
+[
+"enquête",
+2.966
+],
+[
+"cette",
+3.786
+],
+[
+"page",
+3.966
+],
+[
+"a",
+4.246
+],
+[
+"été",
+4.426
+],
+[
+"discrètement",
+4.626
+],
+[
+"retirée",
+5.226
+],
+[
+"du",
+5.706
+],
+[
+"site",
+5.866
+]
+]
+},
+{
+"id": "02_29",
+"block": "VOIX_02",
+"text": "Sans annonce.",
+"ss": 137.967,
+"to": 139.494,
+"words": [
+[
+"sans",
+0.233
+],
+[
+"annonce",
+0.513
+]
+]
+},
+{
+"id": "02_30",
+"block": "VOIX_02",
+"text": "Pourquoi la retirer…",
+"ss": 139.494,
+"to": 140.65,
+"words": [
+[
+"pourquoi",
+0.006
+],
+[
+"la",
+0.286
+],
+[
+"retirer",
+0.486
+]
+]
+},
+{
+"id": "02_31",
+"block": "VOIX_02",
+"text": "si la promesse était vraie ?",
+"ss": 140.65,
+"to": 142.485,
+"words": [
+[
+"si",
+-0.15
+],
+[
+"la",
+0.37
+],
+[
+"promesse",
+0.51
+],
+[
+"était",
+0.87
+],
+[
+"vraie",
+1.48
+]
+]
+},
+{
+"id": "02_32",
+"block": "VOIX_02",
+"text": "Pour le savoir, il faut faire le calcul.",
+"ss": 142.485,
+"to": 144.608,
+"words": [
+[
+"pour",
+0.055
+],
+[
+"le",
+0.155
+],
+[
+"savoir",
+0.275
+],
+[
+"il",
+1.115
+],
+[
+"faut",
+1.175
+],
+[
+"faire",
+1.315
+],
+[
+"le",
+1.495
+],
+[
+"calcul",
+1.615
+]
+]
+},
+{
+"id": "03_01",
+"block": "VOIX_03",
+"text": "On prend un joueur.",
+"ss": 145.005,
+"to": 146.279,
+"words": [
+[
+"on",
+0.055
+],
+[
+"prend",
+0.175
+],
+[
+"un",
+0.375
+],
+[
+"joueur",
+0.675
+]
+]
+},
+{
+"id": "03_02",
+"block": "VOIX_03",
+"text": "Il dépense dix dollars dans l'appli Roblox sur son téléphone.",
+"ss": 146.279,
+"to": 149.45,
+"words": [
+[
+"il",
+0.061
+],
+[
+"dépense",
+0.141
+],
+[
+"dix",
+0.501
+],
+[
+"dollars",
+0.761
+],
+[
+"dans",
+1.061
+],
+[
+"l",
+1.321
+],
+[
+"appli",
+1.461
+],
+[
+"roblox",
+1.621
+],
+[
+"sur",
+2.101
+],
+[
+"son",
+2.361
+],
+[
+"téléphone",
+2.521
+]
+]
+},
+{
+"id": "03_03",
+"block": "VOIX_03",
+"text": "Pour dix dollars, il reçoit huit cents Robux.",
+"ss": 149.796,
+"to": 152.723,
+"words": [
+[
+"pour",
+0.044
+],
+[
+"dix",
+0.184
+],
+[
+"dollars",
+0.364
+],
+[
+"il",
+1.084
+],
+[
+"reçoit",
+1.184
+],
+[
+"huit",
+1.604
+],
+[
+"cents",
+1.604
+],
+[
+"robux",
+2.124
+]
+]
+},
+{
+"id": "03_04",
+"block": "VOIX_03",
+"text": "Il dépense ces huit cents Robux dans un jeu.",
+"ss": 152.723,
+"to": 155.485,
+"words": [
+[
+"il",
+0.137
+],
+[
+"dépense",
+0.377
+],
+[
+"ces",
+0.757
+],
+[
+"huit",
+0.957
+],
+[
+"cents",
+0.957
+],
+[
+"robux",
+1.277
+],
+[
+"dans",
+1.637
+],
+[
+"un",
+1.857
+],
+[
+"jeu",
+2.097
+]
+]
+},
+{
+"id": "03_05",
+"block": "VOIX_03",
+"text": "Roblox garde environ trente pour cent de la vente.",
+"ss": 155.485,
+"to": 158.405,
+"words": [
+[
+"roblox",
+-0.005
+],
+[
+"garde",
+0.575
+],
+[
+"environ",
+0.875
+],
+[
+"trente",
+1.195
+],
+[
+"pour",
+1.702
+],
+[
+"cent",
+1.828
+],
+[
+"de",
+1.955
+],
+[
+"la",
+2.135
+],
+[
+"vente",
+2.215
+]
+]
+},
+{
+"id": "03_06",
+"block": "VOIX_03",
+"text": "Il reste cinq cent soixante Robux au créateur.",
+"ss": 158.405,
+"to": 161.454,
+"words": [
+[
+"il",
+0.055
+],
+[
+"reste",
+0.175
+],
+[
+"cinq",
+0.495
+],
+[
+"cent",
+0.495
+],
+[
+"soixante",
+0.495
+],
+[
+"robux",
+1.355
+],
+[
+"au",
+2.215
+],
+[
+"créateur",
+2.595
+]
+]
+},
+{
+"id": "03_07",
+"block": "VOIX_03",
+"text": "Mais ce ne sont toujours pas des euros, ni des dollars.",
+"ss": 161.454,
+"to": 164.796,
+"words": [
+[
+"mais",
+-0.074
+],
+[
+"ce",
+0.226
+],
+[
+"ne",
+0.506
+],
+[
+"sont",
+0.646
+],
+[
+"toujours",
+0.746
+],
+[
+"pas",
+1.146
+],
+[
+"des",
+1.386
+],
+[
+"euros",
+1.586
+],
+[
+"ni",
+1.846
+],
+[
+"des",
+2.326
+],
+[
+"dollars",
+2.506
+]
+]
+},
+{
+"id": "03_08",
+"block": "VOIX_03",
+"text": "Pour convertir ses Robux en argent réel, le créateur doit passer par le programme officiel de Roblox : le DevEx.",
+"ss": 164.796,
+"to": 171.806,
+"words": [
+[
+"pour",
+-0.036
+],
+[
+"convertir",
+0.184
+],
+[
+"ses",
+0.814
+],
+[
+"robux",
+0.904
+],
+[
+"en",
+1.204
+],
+[
+"argent",
+1.424
+],
+[
+"réel",
+1.684
+],
+[
+"le",
+2.484
+],
+[
+"créateur",
+2.604
+],
+[
+"doit",
+2.984
+],
+[
+"passer",
+3.204
+],
+[
+"par",
+3.504
+],
+[
+"le",
+3.724
+],
+[
+"programme",
+3.844
+],
+[
+"officiel",
+4.184
+],
+[
+"de",
+4.884
+],
+[
+"roblox",
+5.044
+],
+[
+"le",
+5.864
+],
+[
+"devex",
+6.064
+]
+]
+},
+{
+"id": "03_09",
+"block": "VOIX_03",
+"text": "Et là, Roblox rachète chaque Robux à zéro virgule zéro zéro trois huit dollar.",
+"ss": 171.806,
+"to": 177.756,
+"words": [
+[
+"et",
+0.074
+],
+[
+"là",
+0.194
+],
+[
+"roblox",
+0.774
+],
+[
+"rachète",
+1.234
+],
+[
+"chaque",
+1.674
+],
+[
+"robux",
+2.014
+],
+[
+"à",
+2.474
+],
+[
+"zéro",
+2.774
+],
+[
+"virgule",
+3.154
+],
+[
+"zéro",
+3.154
+],
+[
+"zéro",
+3.154
+],
+[
+"trois",
+3.154
+],
+[
+"huit",
+3.154
+],
+[
+"dollar",
+5.614
+]
+]
+},
+{
+"id": "03_10",
+"block": "VOIX_03",
+"text": "Cinq cent soixante fois zéro virgule zéro zéro trois huit…",
+"ss": 177.756,
+"to": 181.33,
+"words": [
+[
+"cinq",
+0.264
+],
+[
+"cent",
+0.264
+],
+[
+"soixante",
+0.264
+],
+[
+"fois",
+1.134
+],
+[
+"zéro",
+1.324
+],
+[
+"virgule",
+1.724
+],
+[
+"zéro",
+1.724
+],
+[
+"zéro",
+1.724
+],
+[
+"trois",
+1.724
+],
+[
+"huit",
+1.724
+]
+]
+},
+{
+"id": "03_11",
+"block": "VOIX_03",
+"text": "ça donne deux dollars et treize centimes.",
+"ss": 182.094,
+"to": 185.211,
+"words": [
+[
+"ça",
+-0.034
+],
+[
+"donne",
+0.206
+],
+[
+"deux",
+0.566
+],
+[
+"dollars",
+1.316
+],
+[
+"et",
+1.526
+],
+[
+"treize",
+1.866
+],
+[
+"centimes",
+2.206
+]
+]
+},
+{
+"id": "03_12",
+"block": "VOIX_03",
+"text": "Sur dix dollars dépensés.",
+"ss": 185.211,
+"to": 187.013,
+"words": [
+[
+"sur",
+-0.011
+],
+[
+"dix",
+0.289
+],
+[
+"dollars",
+0.679
+],
+[
+"dépensés",
+0.829
+]
+]
+},
+{
+"id": "03_13",
+"block": "VOIX_03",
+"text": "Deux dollars pour la personne qui a créé le jeu.",
+"ss": 187.013,
+"to": 189.29,
+"words": [
+[
+"deux",
+-0.053
+],
+[
+"dollars",
+0.397
+],
+[
+"pour",
+0.567
+],
+[
+"la",
+0.807
+],
+[
+"personne",
+0.927
+],
+[
+"qui",
+1.287
+],
+[
+"a",
+1.487
+],
+[
+"créé",
+1.567
+],
+[
+"le",
+1.847
+],
+[
+"jeu",
+1.987
+]
+]
+},
+{
+"id": "03_14",
+"block": "VOIX_03",
+"text": "Regarde le truc autrement.",
+"ss": 189.29,
+"to": 191.286,
+"words": [
+[
+"regarde",
+-0.13
+],
+[
+"le",
+0.85
+],
+[
+"truc",
+0.97
+],
+[
+"autrement",
+1.17
+]
+]
+},
+{
+"id": "03_15",
+"block": "VOIX_03",
+"text": "Le joueur achète un Robux environ un virgule vingt-cinq centime.",
+"ss": 191.286,
+"to": 195.251,
+"words": [
+[
+"le",
+0.094
+],
+[
+"joueur",
+0.214
+],
+[
+"achète",
+0.554
+],
+[
+"un",
+0.954
+],
+[
+"robux",
+1.274
+],
+[
+"environ",
+1.474
+],
+[
+"un",
+1.854
+],
+[
+"virgule",
+2.354
+],
+[
+"vingt",
+2.354
+],
+[
+"cinq",
+2.354
+],
+[
+"centime",
+3.544
+]
+]
+},
+{
+"id": "03_16",
+"block": "VOIX_03",
+"text": "Le créateur le revend à Roblox zéro virgule trente-huit centime.",
+"ss": 195.251,
+"to": 199.29,
+"words": [
+[
+"le",
+0.069
+],
+[
+"créateur",
+0.169
+],
+[
+"le",
+0.529
+],
+[
+"revend",
+0.789
+],
+[
+"à",
+1.029
+],
+[
+"roblox",
+1.149
+],
+[
+"zéro",
+1.569
+],
+[
+"virgule",
+2.169
+],
+[
+"trente",
+2.169
+],
+[
+"huit",
+2.169
+],
+[
+"centime",
+3.589
+]
+]
+},
+{
+"id": "03_17",
+"block": "VOIX_03",
+"text": "C'est comme un casino qui te vend ses jetons un euro…",
+"ss": 199.29,
+"to": 201.83,
+"words": [
+[
+"c",
+0.05
+],
+[
+"est",
+0.19
+],
+[
+"comme",
+0.25
+],
+[
+"un",
+0.41
+],
+[
+"casino",
+0.53
+],
+[
+"qui",
+0.83
+],
+[
+"te",
+1.11
+],
+[
+"vend",
+1.25
+],
+[
+"ses",
+1.39
+],
+[
+"jetons",
+1.57
+],
+[
+"un",
+1.89
+],
+[
+"euro",
+2.39
+]
+]
+},
+{
+"id": "03_18",
+"block": "VOIX_03",
+"text": "et qui te les rachète trente centimes.",
+"ss": 201.83,
+"to": 204.534,
+"words": [
+[
+"et",
+-0.15
+],
+[
+"qui",
+0.55
+],
+[
+"te",
+0.75
+],
+[
+"les",
+0.91
+],
+[
+"rachète",
+1.01
+],
+[
+"trente",
+1.37
+],
+[
+"centimes",
+1.75
+]
+]
+},
+{
+"id": "03_19",
+"block": "VOIX_03",
+"text": "Pour être juste : sur le site web ou avec les gros packs, on a un peu plus de Robux pour le même prix, et on monte autour de deux dollars soixante-dix.",
+"ss": 204.534,
+"to": 212.663,
+"words": [
+[
+"pour",
+-0.014
+],
+[
+"être",
+0.166
+],
+[
+"juste",
+0.306
+],
+[
+"sur",
+1.186
+],
+[
+"le",
+1.326
+],
+[
+"site",
+1.446
+],
+[
+"web",
+1.646
+],
+[
+"ou",
+1.926
+],
+[
+"avec",
+2.206
+],
+[
+"les",
+2.426
+],
+[
+"gros",
+2.566
+],
+[
+"packs",
+2.746
+],
+[
+"on",
+3.446
+],
+[
+"a",
+3.566
+],
+[
+"un",
+3.706
+],
+[
+"peu",
+3.946
+],
+[
+"plus",
+4.106
+],
+[
+"de",
+4.326
+],
+[
+"robux",
+4.676
+],
+[
+"pour",
+4.866
+],
+[
+"le",
+5.066
+],
+[
+"même",
+5.186
+],
+[
+"prix",
+5.326
+],
+[
+"et",
+5.606
+],
+[
+"on",
+6.086
+],
+[
+"monte",
+6.226
+],
+[
+"autour",
+6.486
+],
+[
+"de",
+6.846
+],
+[
+"deux",
+7.086
+],
+[
+"dollars",
+7.346
+],
+[
+"soixante",
+7.346
+],
+[
+"dix",
+7.346
+]
+]
+},
+{
+"id": "03_20",
+"block": "VOIX_03",
+"text": "Depuis juin deux mille vingt-six, Roblox paie aussi un peu mieux certaines ventes faites à des adultes américains vérifiés.",
+"ss": 213.243,
+"to": 219.532,
+"words": [
+[
+"depuis",
+-0.023
+],
+[
+"juin",
+0.357
+],
+[
+"deux",
+0.617
+],
+[
+"mille",
+0.617
+],
+[
+"vingt",
+0.617
+],
+[
+"six",
+0.617
+],
+[
+"roblox",
+1.757
+],
+[
+"paie",
+2.297
+],
+[
+"aussi",
+2.417
+],
+[
+"un",
+2.637
+],
+[
+"peu",
+2.957
+],
+[
+"mieux",
+3.117
+],
+[
+"certaines",
+3.317
+],
+[
+"ventes",
+3.837
+],
+[
+"faites",
+4.037
+],
+[
+"à",
+4.277
+],
+[
+"des",
+4.437
+],
+[
+"adultes",
+4.557
+],
+[
+"américains",
+5.39
+],
+[
+"vérifiés",
+5.864
+]
+]
+},
+{
+"id": "03_21",
+"block": "VOIX_03",
+"text": "Mais pour le public principal de Roblox, plutôt jeune, on reste autour de deux à trois dollars sur dix.",
+"ss": 219.532,
+"to": 225.449,
+"words": [
+[
+"mais",
+0.048
+],
+[
+"pour",
+0.228
+],
+[
+"le",
+0.448
+],
+[
+"public",
+0.548
+],
+[
+"principal",
+0.788
+],
+[
+"de",
+1.288
+],
+[
+"roblox",
+1.528
+],
+[
+"plutôt",
+2.228
+],
+[
+"jeune",
+2.448
+],
+[
+"on",
+3.208
+],
+[
+"reste",
+3.328
+],
+[
+"autour",
+3.528
+],
+[
+"de",
+3.808
+],
+[
+"deux",
+4.048
+],
+[
+"à",
+4.408
+],
+[
+"trois",
+4.588
+],
+[
+"dollars",
+4.868
+],
+[
+"sur",
+5.068
+],
+[
+"dix",
+5.388
+]
+]
+},
+{
+"id": "03_22",
+"block": "VOIX_03",
+"text": "Et non, Roblox n'a pas supprimé le DevEx.",
+"ss": 225.449,
+"to": 228.654,
+"words": [
+[
+"et",
+0.231
+],
+[
+"non",
+0.391
+],
+[
+"roblox",
+0.951
+],
+[
+"n",
+1.371
+],
+[
+"a",
+1.511
+],
+[
+"pas",
+1.571
+],
+[
+"supprimé",
+1.751
+],
+[
+"le",
+2.231
+],
+[
+"devex",
+2.351
+]
+]
+},
+{
+"id": "03_23",
+"block": "VOIX_03",
+"text": "En septembre deux mille vingt-six, il a annoncé un portefeuille qui paie certains créateurs américains directement en dollars.",
+"ss": 228.654,
+"to": 235.134,
+"words": [
+[
+"en",
+0.026
+],
+[
+"septembre",
+0.166
+],
+[
+"deux",
+0.626
+],
+[
+"mille",
+0.626
+],
+[
+"vingt",
+0.626
+],
+[
+"six",
+0.626
+],
+[
+"il",
+1.706
+],
+[
+"a",
+1.806
+],
+[
+"annoncé",
+1.886
+],
+[
+"un",
+2.206
+],
+[
+"portefeuille",
+2.366
+],
+[
+"qui",
+2.946
+],
+[
+"paie",
+3.236
+],
+[
+"certains",
+3.366
+],
+[
+"créateurs",
+3.626
+],
+[
+"américains",
+4.126
+],
+[
+"directement",
+4.726
+],
+[
+"en",
+5.226
+],
+[
+"dollars",
+5.686
+]
+]
+},
+{
+"id": "03_24",
+"block": "VOIX_03",
+"text": "Mais le taux reste le même.",
+"ss": 235.134,
+"to": 236.69,
+"words": [
+[
+"mais",
+-0.014
+],
+[
+"le",
+0.166
+],
+[
+"taux",
+0.326
+],
+[
+"reste",
+0.546
+],
+[
+"le",
+0.886
+],
+[
+"même",
+1.126
+]
+]
+},
+{
+"id": "03_25",
+"block": "VOIX_03",
+"text": "Sur Steam, un développeur garde en général soixante-dix pour cent du prix de son jeu.",
+"ss": 236.69,
+"to": 241.518,
+"words": [
+[
+"sur",
+0.25
+],
+[
+"steam",
+0.47
+],
+[
+"un",
+1.15
+],
+[
+"développeur",
+1.29
+],
+[
+"garde",
+1.81
+],
+[
+"en",
+2.05
+],
+[
+"général",
+2.17
+],
+[
+"soixante",
+2.55
+],
+[
+"dix",
+2.55
+],
+[
+"pour",
+3.263
+],
+[
+"cent",
+3.437
+],
+[
+"du",
+3.61
+],
+[
+"prix",
+3.83
+],
+[
+"de",
+3.99
+],
+[
+"son",
+4.11
+],
+[
+"jeu",
+4.21
+]
+]
+},
+{
+"id": "03_26",
+"block": "VOIX_03",
+"text": "Et ce n'est pas tout.",
+"ss": 241.518,
+"to": 242.491,
+"words": [
+[
+"et",
+-0.018
+],
+[
+"ce",
+0.162
+],
+[
+"n",
+0.262
+],
+[
+"est",
+0.282
+],
+[
+"pas",
+0.342
+],
+[
+"tout",
+0.482
+]
+]
+},
+{
+"id": "03_27",
+"block": "VOIX_03",
+"text": "Pour retirer de l'argent, il faut au minimum trente mille Robux gagnés.",
+"ss": 242.491,
+"to": 246.814,
+"words": [
+[
+"pour",
+0.049
+],
+[
+"retirer",
+0.189
+],
+[
+"de",
+0.649
+],
+[
+"l",
+0.749
+],
+[
+"argent",
+0.809
+],
+[
+"il",
+1.389
+],
+[
+"faut",
+1.509
+],
+[
+"au",
+1.709
+],
+[
+"minimum",
+1.909
+],
+[
+"trente",
+2.329
+],
+[
+"mille",
+3.029
+],
+[
+"robux",
+3.189
+],
+[
+"gagnés",
+3.509
+]
+]
+},
+{
+"id": "03_28",
+"block": "VOIX_03",
+"text": "Soit cent quatorze dollars.",
+"ss": 246.814,
+"to": 248.767,
+"words": [
+[
+"soit",
+-0.074
+],
+[
+"cent",
+0.346
+],
+[
+"quatorze",
+0.346
+],
+[
+"dollars",
+1.126
+]
+]
+},
+{
+"id": "03_29",
+"block": "VOIX_03",
+"text": "En dessous, tu ne touches rien.",
+"ss": 248.767,
+"to": 250.686,
+"words": [
+[
+"en",
+-0.047
+],
+[
+"dessous",
+0.193
+],
+[
+"tu",
+0.493
+],
+[
+"ne",
+0.873
+],
+[
+"touches",
+0.973
+],
+[
+"rien",
+1.093
+]
+]
+},
+{
+"id": "03_30",
+"block": "VOIX_03",
+"text": "En deux mille vingt et un, selon People Make Games, le minimum était même de cent mille Robux, et il fallait payer un abonnement Premium.",
+"ss": 250.686,
+"to": 258.486,
+"words": [
+[
+"en",
+0.094
+],
+[
+"deux",
+0.194
+],
+[
+"mille",
+0.194
+],
+[
+"vingt",
+0.194
+],
+[
+"et",
+0.194
+],
+[
+"un",
+0.194
+],
+[
+"selon",
+1.274
+],
+[
+"people",
+1.474
+],
+[
+"make",
+1.774
+],
+[
+"games",
+2.054
+],
+[
+"le",
+2.854
+],
+[
+"minimum",
+2.954
+],
+[
+"était",
+3.294
+],
+[
+"même",
+3.634
+],
+[
+"de",
+3.874
+],
+[
+"cent",
+4.074
+],
+[
+"mille",
+4.524
+],
+[
+"robux",
+4.634
+],
+[
+"et",
+5.094
+],
+[
+"il",
+5.574
+],
+[
+"fallait",
+5.694
+],
+[
+"payer",
+5.874
+],
+[
+"un",
+6.174
+],
+[
+"abonnement",
+6.454
+],
+[
+"premium",
+6.814
+]
+]
+},
+{
+"id": "03_31",
+"block": "VOIX_03",
+"text": "Ce système a un ancêtre…",
+"ss": 258.486,
+"to": 260.109,
+"words": [
+[
+"ce",
+-0.006
+],
+[
+"système",
+0.194
+],
+[
+"a",
+0.554
+],
+[
+"un",
+0.854
+],
+[
+"ancêtre",
+0.974
+]
+]
+},
+{
+"id": "03_32",
+"block": "VOIX_03",
+"text": "et il date du dix-neuvième siècle.",
+"ss": 260.109,
+"to": 262.716,
+"words": [
+[
+"et",
+-0.149
+],
+[
+"il",
+0.431
+],
+[
+"date",
+0.551
+],
+[
+"du",
+0.811
+],
+[
+"dix",
+1.151
+],
+[
+"neuvième",
+1.751
+],
+[
+"siècle",
+1.751
+]
+]
+},
+{
+"id": "04_01",
+"block": "VOIX_04",
+"text": "People Make Games a fait une comparaison qui fait mal.",
+"ss": 262.716,
+"to": 265.734,
+"words": [
+[
+"people",
+-0.036
+],
+[
+"make",
+0.244
+],
+[
+"games",
+0.524
+],
+[
+"a",
+0.904
+],
+[
+"fait",
+1.104
+],
+[
+"une",
+1.224
+],
+[
+"comparaison",
+1.344
+],
+[
+"qui",
+1.864
+],
+[
+"fait",
+2.064
+],
+[
+"mal",
+2.264
+]
+]
+},
+{
+"id": "04_02",
+"block": "VOIX_04",
+"text": "Aux États-Unis, il y a plus d'un siècle, certaines compagnies minières payaient leurs ouvriers en jetons.",
+"ss": 265.734,
+"to": 271.328,
+"words": [
+[
+"aux",
+0.046
+],
+[
+"états",
+0.326
+],
+[
+"unis",
+0.426
+],
+[
+"il",
+1.066
+],
+[
+"y",
+1.146
+],
+[
+"a",
+1.286
+],
+[
+"plus",
+1.286
+],
+[
+"d",
+1.446
+],
+[
+"un",
+1.566
+],
+[
+"siècle",
+1.646
+],
+[
+"certaines",
+2.406
+],
+[
+"compagnies",
+2.626
+],
+[
+"minières",
+3.146
+],
+[
+"payaient",
+3.586
+],
+[
+"leurs",
+3.886
+],
+[
+"ouvriers",
+4.046
+],
+[
+"en",
+4.466
+],
+[
+"jetons",
+4.766
+]
+]
+},
+{
+"id": "04_03",
+"block": "VOIX_04",
+"text": "Pas en dollars.",
+"ss": 271.328,
+"to": 272.007,
+"words": [
+[
+"pas",
+-0.068
+],
+[
+"en",
+0.132
+],
+[
+"dollars",
+0.252
+]
+]
+},
+{
+"id": "04_04",
+"block": "VOIX_04",
+"text": "Des jetons qu'on ne pouvait dépenser que dans le magasin…",
+"ss": 272.007,
+"to": 275.247,
+"words": [
+[
+"des",
+-0.147
+],
+[
+"jetons",
+0.553
+],
+[
+"qu",
+0.933
+],
+[
+"on",
+1.113
+],
+[
+"ne",
+1.133
+],
+[
+"pouvait",
+1.273
+],
+[
+"dépenser",
+1.473
+],
+[
+"que",
+1.933
+],
+[
+"dans",
+2.253
+],
+[
+"le",
+2.433
+],
+[
+"magasin",
+2.553
+]
+]
+},
+{
+"id": "04_05",
+"block": "VOIX_04",
+"text": "de la compagnie.",
+"ss": 275.247,
+"to": 276.561,
+"words": [
+[
+"de",
+-0.147
+],
+[
+"la",
+0.313
+],
+[
+"compagnie",
+0.433
+]
+]
+},
+{
+"id": "04_06",
+"block": "VOIX_04",
+"text": "Et si un ouvrier voulait échanger ses jetons contre de vrais dollars, la compagnie les lui rachetait à un mauvais taux.",
+"ss": 276.561,
+"to": 282.565,
+"words": [
+[
+"et",
+0.039
+],
+[
+"si",
+0.119
+],
+[
+"un",
+0.279
+],
+[
+"ouvrier",
+0.419
+],
+[
+"voulait",
+0.719
+],
+[
+"échanger",
+1.079
+],
+[
+"ses",
+1.599
+],
+[
+"jetons",
+1.719
+],
+[
+"contre",
+2.079
+],
+[
+"de",
+2.359
+],
+[
+"vrais",
+2.559
+],
+[
+"dollars",
+2.799
+],
+[
+"la",
+3.619
+],
+[
+"compagnie",
+3.739
+],
+[
+"les",
+4.159
+],
+[
+"lui",
+4.279
+],
+[
+"rachetait",
+4.419
+],
+[
+"à",
+4.859
+],
+[
+"un",
+5.039
+],
+[
+"mauvais",
+5.159
+],
+[
+"taux",
+5.419
+]
+]
+},
+{
+"id": "04_07",
+"block": "VOIX_04",
+"text": "Résultat : l'argent restait chez le patron.",
+"ss": 282.565,
+"to": 285.281,
+"words": [
+[
+"résultat",
+0.095
+],
+[
+"l",
+1.115
+],
+[
+"argent",
+1.195
+],
+[
+"restait",
+1.475
+],
+[
+"chez",
+2.015
+],
+[
+"le",
+2.115
+],
+[
+"patron",
+2.275
+]
+]
+},
+{
+"id": "04_08",
+"block": "VOIX_04",
+"text": "Ce système a été tellement critiqué qu'en mille neuf cent trente-huit, une grande loi américaine sur le travail a rendu illégal le fait de payer les salaires en jetons.",
+"ss": 285.281,
+"to": 294.682,
+"words": [
+[
+"ce",
+0.119
+],
+[
+"système",
+0.279
+],
+[
+"a",
+0.639
+],
+[
+"été",
+0.819
+],
+[
+"tellement",
+1.019
+],
+[
+"critiqué",
+1.419
+],
+[
+"qu",
+2.079
+],
+[
+"en",
+2.479
+],
+[
+"mille",
+2.559
+],
+[
+"neuf",
+2.559
+],
+[
+"cent",
+2.559
+],
+[
+"trente",
+2.559
+],
+[
+"huit",
+2.559
+],
+[
+"une",
+3.819
+],
+[
+"grande",
+4.039
+],
+[
+"loi",
+4.379
+],
+[
+"américaine",
+4.599
+],
+[
+"sur",
+5.139
+],
+[
+"le",
+5.299
+],
+[
+"travail",
+5.419
+],
+[
+"a",
+5.819
+],
+[
+"rendu",
+6.119
+],
+[
+"illégal",
+6.809
+],
+[
+"le",
+7.159
+],
+[
+"fait",
+7.419
+],
+[
+"de",
+7.539
+],
+[
+"payer",
+7.719
+],
+[
+"les",
+7.939
+],
+[
+"salaires",
+8.159
+],
+[
+"en",
+8.459
+],
+[
+"jetons",
+8.599
+]
+]
+},
+{
+"id": "04_09",
+"block": "VOIX_04",
+"text": "Évidemment, ce n'est pas exactement pareil.",
+"ss": 294.682,
+"to": 297.07,
+"words": [
+[
+"évidemment",
+0.038
+],
+[
+"ce",
+0.818
+],
+[
+"n",
+1.018
+],
+[
+"est",
+1.058
+],
+[
+"pas",
+1.138
+],
+[
+"exactement",
+1.278
+],
+[
+"pareil",
+1.738
+]
+]
+},
+{
+"id": "04_10",
+"block": "VOIX_04",
+"text": "Un créateur Roblox n'est pas un salarié, et personne ne l'oblige à créer.",
+"ss": 297.445,
+"to": 301.452,
+"words": [
+[
+"un",
+-0.025
+],
+[
+"créateur",
+0.115
+],
+[
+"roblox",
+0.515
+],
+[
+"n",
+0.995
+],
+[
+"est",
+1.195
+],
+[
+"pas",
+1.255
+],
+[
+"un",
+1.415
+],
+[
+"salarié",
+1.615
+],
+[
+"et",
+2.075
+],
+[
+"personne",
+2.555
+],
+[
+"ne",
+2.915
+],
+[
+"l",
+3.175
+],
+[
+"oblige",
+3.275
+],
+[
+"à",
+3.495
+],
+[
+"créer",
+3.595
+]
+]
+},
+{
+"id": "04_11",
+"block": "VOIX_04",
+"text": "Mais le principe se ressemble : une monnaie maison, que tu dépenses surtout chez le patron, et qu'il te rachète au prix qu'il décide.",
+"ss": 301.973,
+"to": 309.035,
+"words": [
+[
+"mais",
+-0.013
+],
+[
+"le",
+0.127
+],
+[
+"principe",
+0.247
+],
+[
+"se",
+0.507
+],
+[
+"ressemble",
+0.767
+],
+[
+"une",
+1.667
+],
+[
+"monnaie",
+1.827
+],
+[
+"maison",
+2.107
+],
+[
+"que",
+2.407
+],
+[
+"tu",
+2.987
+],
+[
+"dépenses",
+3.107
+],
+[
+"surtout",
+3.687
+],
+[
+"chez",
+3.907
+],
+[
+"le",
+4.127
+],
+[
+"patron",
+4.227
+],
+[
+"et",
+4.507
+],
+[
+"qu",
+5.127
+],
+[
+"il",
+5.207
+],
+[
+"te",
+5.247
+],
+[
+"rachète",
+5.427
+],
+[
+"au",
+5.807
+],
+[
+"prix",
+6.087
+],
+[
+"qu",
+6.267
+],
+[
+"il",
+6.387
+],
+[
+"décide",
+6.447
+]
+]
+},
+{
+"id": "04_12",
+"block": "VOIX_04",
+"text": "Mais attends.",
+"ss": 309.397,
+"to": 310.287,
+"words": [
+[
+"mais",
+0.043
+],
+[
+"attends",
+0.183
+]
+]
+},
+{
+"id": "04_13",
+"block": "VOIX_04",
+"text": "Si c'est si injuste…",
+"ss": 310.287,
+"to": 312.052,
+"words": [
+[
+"si",
+0.073
+],
+[
+"c",
+0.333
+],
+[
+"est",
+0.473
+],
+[
+"si",
+0.553
+],
+[
+"injuste",
+0.753
+]
+]
+},
+{
+"id": "04_14",
+"block": "VOIX_04",
+"text": "pourquoi il y a des millionnaires sur Roblox ?",
+"ss": 312.052,
+"to": 314.531,
+"words": [
+[
+"pourquoi",
+0.008
+],
+[
+"il",
+0.248
+],
+[
+"y",
+0.448
+],
+[
+"a",
+0.528
+],
+[
+"des",
+0.568
+],
+[
+"millionnaires",
+0.668
+],
+[
+"sur",
+1.268
+],
+[
+"roblox",
+1.468
+]
+]
+},
+{
+"id": "04_15",
+"block": "VOIX_04",
+"text": "Parce que oui, certains gagnent énormément.",
+"ss": 314.531,
+"to": 316.989,
+"words": [
+[
+"parce",
+-0.031
+],
+[
+"que",
+0.169
+],
+[
+"oui",
+0.349
+],
+[
+"certains",
+1.009
+],
+[
+"gagnent",
+1.209
+],
+[
+"énormément",
+1.769
+]
+]
+},
+{
+"id": "04_16",
+"block": "VOIX_04",
+"text": "Sur un an, de juillet deux mille vingt-cinq à juin deux mille vingt-six, Roblox a versé un virgule sept milliard de dollars aux créateurs.",
+"ss": 317.564,
+"to": 325.63,
+"words": [
+[
+"sur",
+0.076
+],
+[
+"un",
+0.276
+],
+[
+"an",
+0.536
+],
+[
+"de",
+1.176
+],
+[
+"juillet",
+1.236
+],
+[
+"deux",
+1.596
+],
+[
+"mille",
+1.596
+],
+[
+"vingt",
+1.596
+],
+[
+"cinq",
+1.596
+],
+[
+"à",
+2.216
+],
+[
+"juin",
+2.596
+],
+[
+"deux",
+2.876
+],
+[
+"mille",
+2.876
+],
+[
+"vingt",
+2.876
+],
+[
+"six",
+2.876
+],
+[
+"roblox",
+4.096
+],
+[
+"a",
+4.616
+],
+[
+"versé",
+4.776
+],
+[
+"un",
+5.216
+],
+[
+"virgule",
+5.516
+],
+[
+"sept",
+5.516
+],
+[
+"milliard",
+6.116
+],
+[
+"de",
+6.816
+],
+[
+"dollars",
+6.956
+],
+[
+"aux",
+7.236
+],
+[
+"créateurs",
+7.436
+]
+]
+},
+{
+"id": "04_17",
+"block": "VOIX_04",
+"text": "Les mille plus gros ont touché en moyenne un virgule quatre million de dollars chacun.",
+"ss": 326.008,
+"to": 330.45,
+"words": [
+[
+"les",
+-0.028
+],
+[
+"mille",
+0.192
+],
+[
+"plus",
+0.512
+],
+[
+"gros",
+0.672
+],
+[
+"ont",
+0.932
+],
+[
+"touché",
+1.192
+],
+[
+"en",
+1.492
+],
+[
+"moyenne",
+1.572
+],
+[
+"un",
+1.992
+],
+[
+"virgule",
+2.292
+],
+[
+"quatre",
+2.292
+],
+[
+"million",
+3.192
+],
+[
+"de",
+3.452
+],
+[
+"dollars",
+3.712
+],
+[
+"chacun",
+3.952
+]
+]
+},
+{
+"id": "04_18",
+"block": "VOIX_04",
+"text": "Et les dix plus gros…",
+"ss": 330.45,
+"to": 332.243,
+"words": [
+[
+"et",
+-0.15
+],
+[
+"les",
+0.57
+],
+[
+"dix",
+0.69
+],
+[
+"plus",
+0.97
+],
+[
+"gros",
+1.15
+]
+]
+},
+{
+"id": "04_19",
+"block": "VOIX_04",
+"text": "soixante-cinq virgule sept millions.",
+"ss": 332.243,
+"to": 334.715,
+"words": [
+[
+"soixante",
+0.077
+],
+[
+"cinq",
+0.077
+],
+[
+"virgule",
+0.817
+],
+[
+"sept",
+0.817
+],
+[
+"millions",
+1.637
+]
+]
+},
+{
+"id": "04_20",
+"block": "VOIX_04",
+"text": "Chacun.",
+"ss": 334.715,
+"to": 335.37,
+"words": [
+[
+"chacun",
+-0.055
+]
+]
+},
+{
+"id": "04_21",
+"block": "VOIX_04",
+"text": "Souvent, derrière ces comptes, il n'y a pas un ado seul dans sa chambre, mais des studios entiers.",
+"ss": 335.765,
+"to": 341.799,
+"words": [
+[
+"souvent",
+0.015
+],
+[
+"derrière",
+0.855
+],
+[
+"ces",
+1.015
+],
+[
+"comptes",
+1.315
+],
+[
+"il",
+1.975
+],
+[
+"n",
+2.075
+],
+[
+"y",
+2.155
+],
+[
+"a",
+2.215
+],
+[
+"pas",
+2.215
+],
+[
+"un",
+2.395
+],
+[
+"ado",
+2.675
+],
+[
+"seul",
+2.975
+],
+[
+"dans",
+3.295
+],
+[
+"sa",
+3.475
+],
+[
+"chambre",
+3.635
+],
+[
+"mais",
+3.975
+],
+[
+"des",
+4.375
+],
+[
+"studios",
+4.515
+],
+[
+"entiers",
+4.875
+]
+]
+},
+{
+"id": "04_22",
+"block": "VOIX_04",
+"text": "La chaîne Starter Story est allée voir de jeunes créateurs américains qui vivent de Roblox.",
+"ss": 341.799,
+"to": 346.683,
+"words": [
+[
+"la",
+-0.039
+],
+[
+"chaîne",
+0.141
+],
+[
+"starter",
+0.361
+],
+[
+"story",
+0.821
+],
+[
+"est",
+1.201
+],
+[
+"allée",
+1.481
+],
+[
+"voir",
+1.681
+],
+[
+"de",
+1.821
+],
+[
+"jeunes",
+2.041
+],
+[
+"créateurs",
+2.241
+],
+[
+"américains",
+2.681
+],
+[
+"qui",
+3.241
+],
+[
+"vivent",
+3.441
+],
+[
+"de",
+3.741
+],
+[
+"roblox",
+3.881
+]
+]
+},
+{
+"id": "04_23",
+"block": "VOIX_04",
+"text": "L'histoire de l'un d'eux est parlante.",
+"ss": 346.683,
+"to": 348.373,
+"words": [
+[
+"l",
+-0.043
+],
+[
+"histoire",
+0.137
+],
+[
+"de",
+0.377
+],
+[
+"l",
+0.557
+],
+[
+"un",
+0.657
+],
+[
+"d",
+0.697
+],
+[
+"eux",
+0.857
+],
+[
+"est",
+0.897
+],
+[
+"parlante",
+1.077
+]
+]
+},
+{
+"id": "04_24",
+"block": "VOIX_04",
+"text": "Selon Starter Story, il a passé ses années de lycée sur un énorme jeu, avec environ trois cent mille dollars investis.",
+"ss": 348.373,
+"to": 355.685,
+"words": [
+[
+"selon",
+0.347
+],
+[
+"starter",
+0.607
+],
+[
+"story",
+1.007
+],
+[
+"il",
+1.787
+],
+[
+"a",
+1.907
+],
+[
+"passé",
+2.007
+],
+[
+"ses",
+2.247
+],
+[
+"années",
+2.427
+],
+[
+"de",
+2.727
+],
+[
+"lycée",
+2.887
+],
+[
+"sur",
+3.207
+],
+[
+"un",
+3.407
+],
+[
+"énorme",
+3.567
+],
+[
+"jeu",
+4.227
+],
+[
+"avec",
+4.407
+],
+[
+"environ",
+4.947
+],
+[
+"trois",
+5.367
+],
+[
+"cent",
+5.894
+],
+[
+"mille",
+6.0
+],
+[
+"dollars",
+6.107
+],
+[
+"investis",
+6.857
+]
+]
+},
+{
+"id": "04_25",
+"block": "VOIX_04",
+"text": "Le jeu n'a jamais décollé.",
+"ss": 355.685,
+"to": 357.845,
+"words": [
+[
+"le",
+0.015
+],
+[
+"jeu",
+0.235
+],
+[
+"n",
+0.455
+],
+[
+"a",
+0.795
+],
+[
+"jamais",
+0.835
+],
+[
+"décollé",
+1.155
+]
+]
+},
+{
+"id": "04_26",
+"block": "VOIX_04",
+"text": "Épuisé, il décide de faire l'inverse : un petit jeu, fait en deux semaines.",
+"ss": 357.845,
+"to": 362.894,
+"words": [
+[
+"épuisé",
+0.035
+],
+[
+"il",
+0.955
+],
+[
+"décide",
+1.115
+],
+[
+"de",
+1.455
+],
+[
+"faire",
+1.575
+],
+[
+"l",
+1.715
+],
+[
+"inverse",
+1.855
+],
+[
+"un",
+2.675
+],
+[
+"petit",
+2.815
+],
+[
+"jeu",
+3.075
+],
+[
+"fait",
+3.375
+],
+[
+"en",
+3.915
+],
+[
+"deux",
+4.015
+],
+[
+"semaines",
+4.235
+]
+]
+},
+{
+"id": "04_27",
+"block": "VOIX_04",
+"text": "Et ce petit jeu lui rapporte environ quarante-cinq mille dollars par mois.",
+"ss": 362.894,
+"to": 366.961,
+"words": [
+[
+"et",
+0.006
+],
+[
+"ce",
+0.126
+],
+[
+"petit",
+0.266
+],
+[
+"jeu",
+0.506
+],
+[
+"lui",
+0.826
+],
+[
+"rapporte",
+1.266
+],
+[
+"environ",
+1.626
+],
+[
+"quarante",
+1.986
+],
+[
+"cinq",
+1.986
+],
+[
+"mille",
+2.736
+],
+[
+"dollars",
+2.946
+],
+[
+"par",
+3.166
+],
+[
+"mois",
+3.466
+]
+]
+},
+{
+"id": "04_28",
+"block": "VOIX_04",
+"text": "Sa leçon : teste d'abord, construis ensuite.",
+"ss": 366.961,
+"to": 370.082,
+"words": [
+[
+"sa",
+0.059
+],
+[
+"leçon",
+0.259
+],
+[
+"teste",
+1.079
+],
+[
+"d",
+1.339
+],
+[
+"abord",
+1.579
+],
+[
+"construis",
+2.259
+],
+[
+"ensuite",
+2.739
+]
+]
+},
+{
+"id": "04_29",
+"block": "VOIX_04",
+"text": "Leur recette tient en trois idées.",
+"ss": 370.662,
+"to": 372.885,
+"words": [
+[
+"leur",
+0.098
+],
+[
+"recette",
+0.258
+],
+[
+"tient",
+0.698
+],
+[
+"en",
+1.018
+],
+[
+"trois",
+1.198
+],
+[
+"idées",
+1.438
+]
+]
+},
+{
+"id": "04_30",
+"block": "VOIX_04",
+"text": "Un jeu sur lequel on a envie de cliquer.",
+"ss": 372.885,
+"to": 375.327,
+"words": [
+[
+"un",
+0.035
+],
+[
+"jeu",
+0.155
+],
+[
+"sur",
+0.395
+],
+[
+"lequel",
+0.615
+],
+[
+"on",
+0.875
+],
+[
+"a",
+1.035
+],
+[
+"envie",
+1.175
+],
+[
+"de",
+1.495
+],
+[
+"cliquer",
+1.655
+]
+]
+},
+{
+"id": "04_31",
+"block": "VOIX_04",
+"text": "Un jeu auquel on joue entre amis.",
+"ss": 375.327,
+"to": 377.485,
+"words": [
+[
+"un",
+-0.007
+],
+[
+"jeu",
+0.213
+],
+[
+"auquel",
+0.453
+],
+[
+"on",
+0.813
+],
+[
+"joue",
+0.973
+],
+[
+"entre",
+1.173
+],
+[
+"amis",
+1.493
+]
+]
+},
+{
+"id": "04_32",
+"block": "VOIX_04",
+"text": "Et un jeu auquel on revient.",
+"ss": 377.485,
+"to": 379.443,
+"words": [
+[
+"et",
+-0.065
+],
+[
+"un",
+0.175
+],
+[
+"jeu",
+0.355
+],
+[
+"auquel",
+0.535
+],
+[
+"on",
+0.955
+],
+[
+"revient",
+1.075
+]
+]
+},
+{
+"id": "04_33",
+"block": "VOIX_04",
+"text": "Grow a Garden, le jeu de jardin du début, est un bon exemple.",
+"ss": 379.443,
+"to": 383.448,
+"words": [
+[
+"grow",
+-0.023
+],
+[
+"a",
+0.297
+],
+[
+"garden",
+0.457
+],
+[
+"le",
+1.137
+],
+[
+"jeu",
+1.317
+],
+[
+"de",
+1.457
+],
+[
+"jardin",
+1.577
+],
+[
+"du",
+1.877
+],
+[
+"début",
+2.017
+],
+[
+"est",
+2.677
+],
+[
+"un",
+2.817
+],
+[
+"bon",
+2.937
+],
+[
+"exemple",
+3.077
+]
+]
+},
+{
+"id": "04_34",
+"block": "VOIX_04",
+"text": "En avril deux mille vingt-cinq, quand il n'avait qu'environ mille joueurs, un studio professionnel, Splitting Point, en a acheté une part.",
+"ss": 383.448,
+"to": 390.845,
+"words": [
+[
+"en",
+0.012
+],
+[
+"avril",
+0.152
+],
+[
+"deux",
+0.452
+],
+[
+"mille",
+0.452
+],
+[
+"vingt",
+0.452
+],
+[
+"cinq",
+0.452
+],
+[
+"quand",
+1.552
+],
+[
+"il",
+1.632
+],
+[
+"n",
+1.792
+],
+[
+"avait",
+1.932
+],
+[
+"qu",
+2.012
+],
+[
+"environ",
+2.152
+],
+[
+"mille",
+2.412
+],
+[
+"joueurs",
+2.712
+],
+[
+"un",
+3.532
+],
+[
+"studio",
+3.652
+],
+[
+"professionnel",
+3.912
+],
+[
+"splitting",
+4.892
+],
+[
+"point",
+5.252
+],
+[
+"en",
+6.032
+],
+[
+"a",
+6.172
+],
+[
+"acheté",
+6.272
+],
+[
+"une",
+6.512
+],
+[
+"part",
+6.672
+]
+]
+},
+{
+"id": "04_35",
+"block": "VOIX_04",
+"text": "Le montant n'a pas été rendu public.",
+"ss": 390.845,
+"to": 393.091,
+"words": [
+[
+"le",
+0.095
+],
+[
+"montant",
+0.195
+],
+[
+"n",
+0.535
+],
+[
+"a",
+0.675
+],
+[
+"pas",
+0.735
+],
+[
+"été",
+0.895
+],
+[
+"rendu",
+1.075
+],
+[
+"public",
+1.335
+]
+]
+},
+{
+"id": "04_36",
+"block": "VOIX_04",
+"text": "Ensuite, le studio a mis une grosse équipe dessus, avec des mises à jour chaque semaine.",
+"ss": 393.091,
+"to": 398.047,
+"words": [
+[
+"ensuite",
+-0.071
+],
+[
+"le",
+0.769
+],
+[
+"studio",
+0.909
+],
+[
+"a",
+1.209
+],
+[
+"mis",
+1.409
+],
+[
+"une",
+1.509
+],
+[
+"grosse",
+1.649
+],
+[
+"équipe",
+1.949
+],
+[
+"dessus",
+2.309
+],
+[
+"avec",
+2.949
+],
+[
+"des",
+3.109
+],
+[
+"mises",
+3.289
+],
+[
+"à",
+3.489
+],
+[
+"jour",
+3.589
+],
+[
+"chaque",
+3.769
+],
+[
+"semaine",
+4.069
+]
+]
+},
+{
+"id": "04_37",
+"block": "VOIX_04",
+"text": "Deux mois plus tard : record mondial.",
+"ss": 398.047,
+"to": 400.687,
+"words": [
+[
+"deux",
+0.073
+],
+[
+"mois",
+0.273
+],
+[
+"plus",
+0.353
+],
+[
+"tard",
+0.493
+],
+[
+"record",
+1.373
+],
+[
+"mondial",
+1.653
+]
+]
+},
+{
+"id": "04_38",
+"block": "VOIX_04",
+"text": "Et en octobre deux mille vingt-cinq, un autre jeu, Steal a Brainrot, fait encore mieux : vingt-cinq virgule quatre millions de joueurs en même temps.",
+"ss": 400.687,
+"to": 409.648,
+"words": [
+[
+"et",
+0.073
+],
+[
+"en",
+0.153
+],
+[
+"octobre",
+0.273
+],
+[
+"deux",
+0.693
+],
+[
+"mille",
+0.693
+],
+[
+"vingt",
+0.693
+],
+[
+"cinq",
+0.693
+],
+[
+"un",
+1.813
+],
+[
+"autre",
+1.933
+],
+[
+"jeu",
+2.173
+],
+[
+"steal",
+2.878
+],
+[
+"a",
+3.263
+],
+[
+"brainrot",
+3.648
+],
+[
+"fait",
+4.033
+],
+[
+"encore",
+4.173
+],
+[
+"mieux",
+4.573
+],
+[
+"vingt",
+5.353
+],
+[
+"cinq",
+5.353
+],
+[
+"virgule",
+5.773
+],
+[
+"quatre",
+5.773
+],
+[
+"millions",
+6.653
+],
+[
+"de",
+7.133
+],
+[
+"joueurs",
+7.393
+],
+[
+"en",
+7.753
+],
+[
+"même",
+7.953
+],
+[
+"temps",
+8.213
+]
+]
+},
+{
+"id": "04_39",
+"block": "VOIX_04",
+"text": "À l'époque, le record pour un seul jeu.",
+"ss": 409.648,
+"to": 412.326,
+"words": [
+[
+"à",
+0.012
+],
+[
+"l",
+0.112
+],
+[
+"époque",
+0.192
+],
+[
+"le",
+0.832
+],
+[
+"record",
+0.972
+],
+[
+"pour",
+1.312
+],
+[
+"un",
+1.632
+],
+[
+"seul",
+1.892
+],
+[
+"jeu",
+2.052
+]
+]
+},
+{
+"id": "04_40",
+"block": "VOIX_04",
+"text": "Donc oui, l'argent existe.",
+"ss": 412.326,
+"to": 414.176,
+"words": [
+[
+"donc",
+0.054
+],
+[
+"oui",
+0.194
+],
+[
+"l",
+0.914
+],
+[
+"argent",
+0.974
+],
+[
+"existe",
+1.154
+]
+]
+},
+{
+"id": "04_41",
+"block": "VOIX_04",
+"text": "Mais regarde bien qui le gagne : des studios, des équipes, des gens qui ont déjà de l'argent à investir.",
+"ss": 414.176,
+"to": 420.197,
+"words": [
+[
+"mais",
+0.344
+],
+[
+"regarde",
+0.464
+],
+[
+"bien",
+0.724
+],
+[
+"qui",
+1.064
+],
+[
+"le",
+1.264
+],
+[
+"gagne",
+1.404
+],
+[
+"des",
+2.184
+],
+[
+"studios",
+2.324
+],
+[
+"des",
+3.144
+],
+[
+"équipes",
+3.224
+],
+[
+"des",
+4.084
+],
+[
+"gens",
+4.244
+],
+[
+"qui",
+4.444
+],
+[
+"ont",
+4.584
+],
+[
+"déjà",
+4.704
+],
+[
+"de",
+5.044
+],
+[
+"l",
+5.264
+],
+[
+"argent",
+5.344
+],
+[
+"à",
+5.584
+],
+[
+"investir",
+5.704
+]
+]
+},
+{
+"id": "05_01",
+"block": "VOIX_05",
+"text": "Quand des créateurs demandent une plus grosse part, on entend souvent la même réponse : Roblox perd de l'argent, il ne peut pas payer plus.",
+"ss": 420.931,
+"to": 428.25,
+"words": [
+[
+"quand",
+-0.031
+],
+[
+"des",
+0.129
+],
+[
+"créateurs",
+0.329
+],
+[
+"demandent",
+0.629
+],
+[
+"une",
+1.049
+],
+[
+"plus",
+1.169
+],
+[
+"grosse",
+1.389
+],
+[
+"part",
+1.609
+],
+[
+"on",
+2.329
+],
+[
+"entend",
+2.449
+],
+[
+"souvent",
+2.609
+],
+[
+"la",
+3.009
+],
+[
+"même",
+3.189
+],
+[
+"réponse",
+3.389
+],
+[
+"roblox",
+4.449
+],
+[
+"perd",
+4.929
+],
+[
+"de",
+5.189
+],
+[
+"l",
+5.369
+],
+[
+"argent",
+5.429
+],
+[
+"il",
+6.089
+],
+[
+"ne",
+6.169
+],
+[
+"peut",
+6.309
+],
+[
+"pas",
+6.429
+],
+[
+"payer",
+6.609
+],
+[
+"plus",
+6.809
+]
+]
+},
+{
+"id": "05_02",
+"block": "VOIX_05",
+"text": "Et c'est vrai, sur le papier.",
+"ss": 428.606,
+"to": 430.449,
+"words": [
+[
+"et",
+0.034
+],
+[
+"c",
+0.174
+],
+[
+"est",
+0.274
+],
+[
+"vrai",
+0.314
+],
+[
+"sur",
+0.514
+],
+[
+"le",
+0.974
+],
+[
+"papier",
+1.114
+]
+]
+},
+{
+"id": "05_03",
+"block": "VOIX_05",
+"text": "En deux mille vingt-cinq, Roblox a perdu environ un virgule zéro sept milliard de dollars.",
+"ss": 430.449,
+"to": 435.867,
+"words": [
+[
+"en",
+0.071
+],
+[
+"deux",
+0.171
+],
+[
+"mille",
+0.171
+],
+[
+"vingt",
+0.171
+],
+[
+"cinq",
+0.171
+],
+[
+"roblox",
+1.291
+],
+[
+"a",
+1.791
+],
+[
+"perdu",
+1.911
+],
+[
+"environ",
+2.151
+],
+[
+"un",
+2.571
+],
+[
+"virgule",
+3.011
+],
+[
+"zéro",
+3.011
+],
+[
+"sept",
+3.011
+],
+[
+"milliard",
+3.651
+],
+[
+"de",
+4.651
+],
+[
+"dollars",
+4.791
+]
+]
+},
+{
+"id": "05_04",
+"block": "VOIX_05",
+"text": "Où part l'argent ?",
+"ss": 435.867,
+"to": 436.804,
+"words": [
+[
+"où",
+-0.1
+],
+[
+"part",
+0.126
+],
+[
+"l",
+0.353
+],
+[
+"argent",
+0.493
+]
+]
+},
+{
+"id": "05_05",
+"block": "VOIX_05",
+"text": "Les paiements aux créateurs, les serveurs, la sécurité et la modération, et la part d'Apple et Google sur chaque achat fait sur téléphone.",
+"ss": 437.134,
+"to": 445.246,
+"words": [
+[
+"les",
+0.066
+],
+[
+"paiements",
+0.186
+],
+[
+"aux",
+0.486
+],
+[
+"créateurs",
+0.626
+],
+[
+"les",
+1.506
+],
+[
+"serveurs",
+1.566
+],
+[
+"la",
+2.466
+],
+[
+"sécurité",
+2.546
+],
+[
+"et",
+2.966
+],
+[
+"la",
+3.386
+],
+[
+"modération",
+3.506
+],
+[
+"et",
+4.406
+],
+[
+"la",
+4.606
+],
+[
+"part",
+4.746
+],
+[
+"d",
+4.926
+],
+[
+"apple",
+5.066
+],
+[
+"et",
+5.346
+],
+[
+"google",
+5.526
+],
+[
+"sur",
+5.846
+],
+[
+"chaque",
+6.166
+],
+[
+"achat",
+6.506
+],
+[
+"fait",
+6.826
+],
+[
+"sur",
+7.006
+],
+[
+"téléphone",
+7.186
+]
+]
+},
+{
+"id": "05_06",
+"block": "VOIX_05",
+"text": "Et il y a un détail de comptable : quand tu achètes des Robux, Roblox ne compte pas tout l'argent le jour de l'achat.",
+"ss": 445.246,
+"to": 451.485,
+"words": [
+[
+"et",
+0.014
+],
+[
+"il",
+0.174
+],
+[
+"y",
+0.294
+],
+[
+"a",
+0.374
+],
+[
+"un",
+0.394
+],
+[
+"détail",
+0.474
+],
+[
+"de",
+0.814
+],
+[
+"comptable",
+0.974
+],
+[
+"quand",
+1.954
+],
+[
+"tu",
+2.074
+],
+[
+"achètes",
+2.214
+],
+[
+"des",
+2.474
+],
+[
+"robux",
+2.654
+],
+[
+"roblox",
+3.414
+],
+[
+"ne",
+3.874
+],
+[
+"compte",
+4.034
+],
+[
+"pas",
+4.214
+],
+[
+"tout",
+4.494
+],
+[
+"l",
+4.754
+],
+[
+"argent",
+4.874
+],
+[
+"le",
+5.114
+],
+[
+"jour",
+5.294
+],
+[
+"de",
+5.474
+],
+[
+"l",
+5.594
+],
+[
+"achat",
+5.674
+]
+]
+},
+{
+"id": "05_07",
+"block": "VOIX_05",
+"text": "Il l'étale sur plusieurs mois.",
+"ss": 451.485,
+"to": 453.452,
+"words": [
+[
+"il",
+0.075
+],
+[
+"l",
+0.195
+],
+[
+"étale",
+0.355
+],
+[
+"sur",
+0.635
+],
+[
+"plusieurs",
+0.835
+],
+[
+"mois",
+1.235
+]
+]
+},
+{
+"id": "05_08",
+"block": "VOIX_05",
+"text": "Donc tout l'argent encaissé n'apparaît pas tout de suite dans les comptes.",
+"ss": 453.452,
+"to": 456.966,
+"words": [
+[
+"donc",
+0.008
+],
+[
+"tout",
+0.168
+],
+[
+"l",
+0.448
+],
+[
+"argent",
+0.568
+],
+[
+"encaissé",
+0.808
+],
+[
+"n",
+1.288
+],
+[
+"apparaît",
+1.508
+],
+[
+"pas",
+1.808
+],
+[
+"tout",
+1.988
+],
+[
+"de",
+2.168
+],
+[
+"suite",
+2.288
+],
+[
+"dans",
+2.468
+],
+[
+"les",
+2.628
+],
+[
+"comptes",
+2.768
+]
+]
+},
+{
+"id": "05_09",
+"block": "VOIX_05",
+"text": "Mais People Make Games rappelait déjà en deux mille vingt et un un point simple : une entreprise qui « n'a pas d'argent » ne vaut pas des dizaines de milliards de dollars en Bourse.",
+"ss": 456.966,
+"to": 466.007,
+"words": [
+[
+"mais",
+0.014
+],
+[
+"people",
+0.194
+],
+[
+"make",
+0.454
+],
+[
+"games",
+0.674
+],
+[
+"rappelait",
+0.974
+],
+[
+"déjà",
+1.374
+],
+[
+"en",
+1.674
+],
+[
+"deux",
+1.834
+],
+[
+"mille",
+1.834
+],
+[
+"vingt",
+1.834
+],
+[
+"et",
+1.834
+],
+[
+"un",
+1.834
+],
+[
+"un",
+2.394
+],
+[
+"point",
+2.854
+],
+[
+"simple",
+3.014
+],
+[
+"une",
+3.454
+],
+[
+"entreprise",
+4.094
+],
+[
+"qui",
+4.614
+],
+[
+"n",
+4.874
+],
+[
+"a",
+5.254
+],
+[
+"pas",
+5.294
+],
+[
+"d",
+5.514
+],
+[
+"argent",
+5.674
+],
+[
+"ne",
+5.894
+],
+[
+"vaut",
+6.474
+],
+[
+"pas",
+6.594
+],
+[
+"des",
+6.754
+],
+[
+"dizaines",
+6.934
+],
+[
+"de",
+7.394
+],
+[
+"milliards",
+7.594
+],
+[
+"de",
+7.814
+],
+[
+"dollars",
+8.094
+],
+[
+"en",
+8.314
+],
+[
+"bourse",
+8.534
+]
+]
+},
+{
+"id": "05_10",
+"block": "VOIX_05",
+"text": "Roblox choisit d'investir pour grandir.",
+"ss": 466.285,
+"to": 469.049,
+"words": [
+[
+"roblox",
+0.135
+],
+[
+"choisit",
+0.575
+],
+[
+"d",
+1.015
+],
+[
+"investir",
+1.155
+],
+[
+"pour",
+1.695
+],
+[
+"grandir",
+1.875
+]
+]
+},
+{
+"id": "05_11",
+"block": "VOIX_05",
+"text": "C'est un choix.",
+"ss": 469.049,
+"to": 470.091,
+"words": [
+[
+"c",
+0.091
+],
+[
+"est",
+0.171
+],
+[
+"un",
+0.211
+],
+[
+"choix",
+0.371
+]
+]
+},
+{
+"id": "05_12",
+"block": "VOIX_05",
+"text": "Pas une obligation.",
+"ss": 470.091,
+"to": 470.93,
+"words": [
+[
+"pas",
+-0.011
+],
+[
+"une",
+0.109
+],
+[
+"obligation",
+0.249
+]
+]
+},
+{
+"id": "05_13",
+"block": "VOIX_05",
+"text": "Si tu veux savoir où part l'argent derrière les jeux et les marques que tout le monde connaît, abonne-toi.",
+"ss": 471.331,
+"to": 476.134,
+"words": [
+[
+"si",
+0.049
+],
+[
+"tu",
+0.169
+],
+[
+"veux",
+0.289
+],
+[
+"savoir",
+0.389
+],
+[
+"où",
+0.709
+],
+[
+"part",
+1.049
+],
+[
+"l",
+1.229
+],
+[
+"argent",
+1.369
+],
+[
+"derrière",
+1.589
+],
+[
+"les",
+1.829
+],
+[
+"jeux",
+2.109
+],
+[
+"et",
+2.349
+],
+[
+"les",
+2.449
+],
+[
+"marques",
+2.569
+],
+[
+"que",
+2.869
+],
+[
+"tout",
+3.029
+],
+[
+"le",
+3.189
+],
+[
+"monde",
+3.289
+],
+[
+"connaît",
+3.389
+],
+[
+"abonne",
+4.189
+],
+[
+"toi",
+4.409
+]
+]
+},
+{
+"id": "05_14",
+"block": "VOIX_05",
+"text": "Ça prend une seconde.",
+"ss": 476.134,
+"to": 477.606,
+"words": [
+[
+"ça",
+0.226
+],
+[
+"prend",
+0.326
+],
+[
+"une",
+0.486
+],
+[
+"seconde",
+0.666
+]
+]
+},
+{
+"id": "06_01",
+"block": "VOIX_06",
+"text": "Maintenant, l'autre côté.",
+"ss": 477.606,
+"to": 479.139,
+"words": [
+[
+"maintenant",
+-0.006
+],
+[
+"l",
+0.694
+],
+[
+"autre",
+0.914
+],
+[
+"côté",
+1.034
+]
+]
+},
+{
+"id": "06_02",
+"block": "VOIX_06",
+"text": "Sur la même période, plus de quarante-deux mille créateurs participaient au DevEx.",
+"ss": 479.447,
+"to": 484.005,
+"words": [
+[
+"sur",
+0.093
+],
+[
+"la",
+0.253
+],
+[
+"même",
+0.353
+],
+[
+"période",
+0.493
+],
+[
+"plus",
+1.373
+],
+[
+"de",
+1.493
+],
+[
+"quarante",
+1.633
+],
+[
+"deux",
+1.633
+],
+[
+"mille",
+2.243
+],
+[
+"créateurs",
+2.433
+],
+[
+"participaient",
+2.953
+],
+[
+"au",
+3.653
+],
+[
+"devex",
+4.163
+]
+]
+},
+{
+"id": "06_03",
+"block": "VOIX_06",
+"text": "Et le créateur médian, celui qui est pile au milieu, a touché environ mille cinq cents dollars.",
+"ss": 484.005,
+"to": 488.91,
+"words": [
+[
+"et",
+-0.005
+],
+[
+"le",
+0.115
+],
+[
+"créateur",
+0.215
+],
+[
+"médian",
+0.615
+],
+[
+"celui",
+1.315
+],
+[
+"qui",
+1.515
+],
+[
+"est",
+1.755
+],
+[
+"pile",
+1.875
+],
+[
+"au",
+2.155
+],
+[
+"milieu",
+2.235
+],
+[
+"a",
+2.455
+],
+[
+"touché",
+2.695
+],
+[
+"environ",
+3.355
+],
+[
+"mille",
+3.735
+],
+[
+"cinq",
+3.735
+],
+[
+"cents",
+3.735
+],
+[
+"dollars",
+4.295
+]
+]
+},
+{
+"id": "06_04",
+"block": "VOIX_06",
+"text": "Sur toute l'année.",
+"ss": 488.91,
+"to": 490.319,
+"words": [
+[
+"sur",
+-0.15
+],
+[
+"toute",
+0.57
+],
+[
+"l",
+0.89
+],
+[
+"année",
+1.11
+]
+]
+},
+{
+"id": "06_05",
+"block": "VOIX_06",
+"text": "Mille cinq cents dollars.",
+"ss": 490.319,
+"to": 492.133,
+"words": [
+[
+"mille",
+-0.119
+],
+[
+"cinq",
+-0.119
+],
+[
+"cents",
+-0.119
+],
+[
+"dollars",
+0.781
+]
+]
+},
+{
+"id": "06_06",
+"block": "VOIX_06",
+"text": "Et encore : ça, ce sont ceux qui ont réussi à atteindre le minimum pour retirer leur argent.",
+"ss": 492.133,
+"to": 497.556,
+"words": [
+[
+"et",
+-0.053
+],
+[
+"encore",
+0.327
+],
+[
+"ça",
+0.647
+],
+[
+"ce",
+1.347
+],
+[
+"sont",
+1.667
+],
+[
+"ceux",
+1.827
+],
+[
+"qui",
+2.007
+],
+[
+"ont",
+2.147
+],
+[
+"réussi",
+2.267
+],
+[
+"à",
+2.567
+],
+[
+"atteindre",
+2.787
+],
+[
+"le",
+3.107
+],
+[
+"minimum",
+3.327
+],
+[
+"pour",
+3.847
+],
+[
+"retirer",
+4.167
+],
+[
+"leur",
+4.587
+],
+[
+"argent",
+4.707
+]
+]
+},
+{
+"id": "06_07",
+"block": "VOIX_06",
+"text": "Tous ceux qui restent en dessous ne touchent pas un centime en argent réel.",
+"ss": 497.556,
+"to": 501.25,
+"words": [
+[
+"tous",
+0.064
+],
+[
+"ceux",
+0.184
+],
+[
+"qui",
+0.384
+],
+[
+"restent",
+0.524
+],
+[
+"en",
+0.764
+],
+[
+"dessous",
+0.884
+],
+[
+"ne",
+1.244
+],
+[
+"touchent",
+1.584
+],
+[
+"pas",
+1.844
+],
+[
+"un",
+2.024
+],
+[
+"centime",
+2.344
+],
+[
+"en",
+2.784
+],
+[
+"argent",
+2.924
+],
+[
+"réel",
+3.124
+]
+]
+},
+{
+"id": "06_08",
+"block": "VOIX_06",
+"text": "Selon People Make Games, il y a l'histoire d'Emil.",
+"ss": 501.25,
+"to": 504.445,
+"words": [
+[
+"selon",
+0.25
+],
+[
+"people",
+0.55
+],
+[
+"make",
+0.77
+],
+[
+"games",
+1.03
+],
+[
+"il",
+1.39
+],
+[
+"y",
+1.89
+],
+[
+"a",
+1.99
+],
+[
+"l",
+1.99
+],
+[
+"histoire",
+2.09
+],
+[
+"d",
+2.33
+],
+[
+"emil",
+2.89
+]
+]
+},
+{
+"id": "06_09",
+"block": "VOIX_06",
+"text": "Onze ans.",
+"ss": 504.445,
+"to": 505.294,
+"words": [
+[
+"onze",
+0.035
+],
+[
+"ans",
+0.315
+]
+]
+},
+{
+"id": "06_10",
+"block": "VOIX_06",
+"text": "Il a convaincu ses parents de l'envoyer dans un stage d'été pour apprendre à coder sur Roblox.",
+"ss": 505.294,
+"to": 509.925,
+"words": [
+[
+"il",
+0.006
+],
+[
+"a",
+0.106
+],
+[
+"convaincu",
+0.206
+],
+[
+"ses",
+0.606
+],
+[
+"parents",
+0.826
+],
+[
+"de",
+1.046
+],
+[
+"l",
+1.226
+],
+[
+"envoyer",
+1.306
+],
+[
+"dans",
+1.606
+],
+[
+"un",
+1.726
+],
+[
+"stage",
+1.906
+],
+[
+"d",
+2.146
+],
+[
+"été",
+2.306
+],
+[
+"pour",
+2.486
+],
+[
+"apprendre",
+2.726
+],
+[
+"à",
+3.066
+],
+[
+"coder",
+3.206
+],
+[
+"sur",
+3.566
+],
+[
+"roblox",
+3.726
+]
+]
+},
+{
+"id": "06_11",
+"block": "VOIX_06",
+"text": "Il a créé son jeu tout seul.",
+"ss": 509.925,
+"to": 511.55,
+"words": [
+[
+"il",
+0.035
+],
+[
+"a",
+0.175
+],
+[
+"créé",
+0.275
+],
+[
+"son",
+0.535
+],
+[
+"jeu",
+0.735
+],
+[
+"tout",
+0.935
+],
+[
+"seul",
+1.155
+]
+]
+},
+{
+"id": "06_12",
+"block": "VOIX_06",
+"text": "Et son jeu a fait un flop.",
+"ss": 511.55,
+"to": 513.838,
+"words": [
+[
+"et",
+-0.15
+],
+[
+"son",
+0.39
+],
+[
+"jeu",
+0.59
+],
+[
+"a",
+0.87
+],
+[
+"fait",
+1.15
+],
+[
+"un",
+1.31
+],
+[
+"flop",
+1.41
+]
+]
+},
+{
+"id": "06_13",
+"block": "VOIX_06",
+"text": "Emil leur a expliqué un truc très juste.",
+"ss": 513.838,
+"to": 515.734,
+"words": [
+[
+"emil",
+-0.148
+],
+[
+"leur",
+0.322
+],
+[
+"a",
+0.462
+],
+[
+"expliqué",
+0.582
+],
+[
+"un",
+0.962
+],
+[
+"truc",
+1.102
+],
+[
+"très",
+1.282
+],
+[
+"juste",
+1.562
+]
+]
+},
+{
+"id": "06_14",
+"block": "VOIX_06",
+"text": "Un gros jeu a des pics de joueurs, puis il retombe un peu…",
+"ss": 515.734,
+"to": 519.652,
+"words": [
+[
+"un",
+-0.074
+],
+[
+"gros",
+0.586
+],
+[
+"jeu",
+0.826
+],
+[
+"a",
+1.106
+],
+[
+"des",
+1.346
+],
+[
+"pics",
+1.506
+],
+[
+"de",
+1.706
+],
+[
+"joueurs",
+1.866
+],
+[
+"puis",
+2.486
+],
+[
+"il",
+2.666
+],
+[
+"retombe",
+2.886
+],
+[
+"un",
+3.266
+],
+[
+"peu",
+3.406
+]
+]
+},
+{
+"id": "06_15",
+"block": "VOIX_06",
+"text": "et il remonte, encore et encore.",
+"ss": 519.652,
+"to": 522.289,
+"words": [
+[
+"et",
+0.048
+],
+[
+"il",
+0.148
+],
+[
+"remonte",
+0.268
+],
+[
+"encore",
+0.928
+],
+[
+"et",
+1.408
+],
+[
+"encore",
+1.808
+]
+]
+},
+{
+"id": "06_16",
+"block": "VOIX_06",
+"text": "Un petit jeu, lui, a un pic.",
+"ss": 522.289,
+"to": 524.729,
+"words": [
+[
+"un",
+0.051
+],
+[
+"petit",
+0.211
+],
+[
+"jeu",
+0.411
+],
+[
+"lui",
+0.871
+],
+[
+"a",
+1.491
+],
+[
+"un",
+1.591
+],
+[
+"pic",
+1.731
+]
+]
+},
+{
+"id": "06_17",
+"block": "VOIX_06",
+"text": "Puis il retombe.",
+"ss": 524.729,
+"to": 525.887,
+"words": [
+[
+"puis",
+-0.009
+],
+[
+"il",
+0.211
+],
+[
+"retombe",
+0.391
+]
+]
+},
+{
+"id": "06_18",
+"block": "VOIX_06",
+"text": "Et il reste en bas.",
+"ss": 525.887,
+"to": 527.015,
+"words": [
+[
+"et",
+0.013
+],
+[
+"il",
+0.173
+],
+[
+"reste",
+0.273
+],
+[
+"en",
+0.513
+],
+[
+"bas",
+0.673
+]
+]
+},
+{
+"id": "06_19",
+"block": "VOIX_06",
+"text": "Pourquoi ?",
+"ss": 527.015,
+"to": 527.917,
+"words": [
+[
+"pourquoi",
+0.065
+]
+]
+},
+{
+"id": "06_20",
+"block": "VOIX_06",
+"text": "Parce que Roblox met surtout en avant les jeux qui ont déjà beaucoup de joueurs.",
+"ss": 527.917,
+"to": 532.092,
+"words": [
+[
+"parce",
+-0.037
+],
+[
+"que",
+0.163
+],
+[
+"roblox",
+0.323
+],
+[
+"met",
+0.763
+],
+[
+"surtout",
+0.943
+],
+[
+"en",
+1.243
+],
+[
+"avant",
+1.483
+],
+[
+"les",
+1.723
+],
+[
+"jeux",
+1.923
+],
+[
+"qui",
+2.143
+],
+[
+"ont",
+2.283
+],
+[
+"déjà",
+2.403
+],
+[
+"beaucoup",
+2.743
+],
+[
+"de",
+3.203
+],
+[
+"joueurs",
+3.403
+]
+]
+},
+{
+"id": "06_21",
+"block": "VOIX_06",
+"text": "Pour se faire voir, il reste les youtubeurs…",
+"ss": 532.092,
+"to": 534.756,
+"words": [
+[
+"pour",
+0.008
+],
+[
+"se",
+0.148
+],
+[
+"faire",
+0.288
+],
+[
+"voir",
+0.468
+],
+[
+"il",
+1.148
+],
+[
+"reste",
+1.268
+],
+[
+"les",
+1.508
+],
+[
+"youtubeurs",
+2.128
+]
+]
+},
+{
+"id": "06_22",
+"block": "VOIX_06",
+"text": "ou la pub.",
+"ss": 534.756,
+"to": 535.684,
+"words": [
+[
+"ou",
+-0.116
+],
+[
+"la",
+0.104
+],
+[
+"pub",
+0.264
+]
+]
+},
+{
+"id": "06_23",
+"block": "VOIX_06",
+"text": "Et la pub, sur Roblox, elle se paie en Robux.",
+"ss": 535.684,
+"to": 539.051,
+"words": [
+[
+"et",
+-0.004
+],
+[
+"la",
+0.116
+],
+[
+"pub",
+0.256
+],
+[
+"sur",
+0.696
+],
+[
+"roblox",
+0.896
+],
+[
+"elle",
+1.736
+],
+[
+"se",
+1.836
+],
+[
+"paie",
+2.036
+],
+[
+"en",
+2.236
+],
+[
+"robux",
+2.456
+]
+]
+},
+{
+"id": "06_24",
+"block": "VOIX_06",
+"text": "Et ces Robux…",
+"ss": 539.051,
+"to": 540.214,
+"words": [
+[
+"et",
+0.009
+],
+[
+"ces",
+0.149
+],
+[
+"robux",
+0.309
+]
+]
+},
+{
+"id": "06_25",
+"block": "VOIX_06",
+"text": "ils retournent chez Roblox.",
+"ss": 540.214,
+"to": 541.886,
+"words": [
+[
+"ils",
+-0.014
+],
+[
+"retournent",
+0.166
+],
+[
+"chez",
+0.646
+],
+[
+"roblox",
+0.786
+]
+]
+},
+{
+"id": "06_26",
+"block": "VOIX_06",
+"text": "Et c'est là que ça devient vraiment bizarre.",
+"ss": 541.886,
+"to": 543.889,
+"words": [
+[
+"et",
+-0.046
+],
+[
+"c",
+0.174
+],
+[
+"est",
+0.314
+],
+[
+"là",
+0.354
+],
+[
+"que",
+0.534
+],
+[
+"ça",
+0.694
+],
+[
+"devient",
+0.834
+],
+[
+"vraiment",
+1.134
+],
+[
+"bizarre",
+1.534
+]
+]
+},
+{
+"id": "06_27",
+"block": "VOIX_06",
+"text": "Dans la boutique d'avatars, il existe des objets en édition limitée.",
+"ss": 543.889,
+"to": 548.292,
+"words": [
+[
+"dans",
+-0.109
+],
+[
+"la",
+0.571
+],
+[
+"boutique",
+0.691
+],
+[
+"d",
+0.991
+],
+[
+"avatars",
+1.521
+],
+[
+"il",
+1.911
+],
+[
+"existe",
+2.011
+],
+[
+"des",
+2.331
+],
+[
+"objets",
+2.571
+],
+[
+"en",
+2.911
+],
+[
+"édition",
+3.051
+],
+[
+"limitée",
+3.411
+]
+]
+},
+{
+"id": "06_28",
+"block": "VOIX_06",
+"text": "Roblox en vend un nombre limité, ou pendant un temps limité.",
+"ss": 548.292,
+"to": 552.006,
+"words": [
+[
+"roblox",
+0.068
+],
+[
+"en",
+0.528
+],
+[
+"vend",
+0.768
+],
+[
+"un",
+0.888
+],
+[
+"nombre",
+1.068
+],
+[
+"limité",
+1.288
+],
+[
+"ou",
+1.948
+],
+[
+"pendant",
+2.248
+],
+[
+"un",
+2.528
+],
+[
+"temps",
+2.708
+],
+[
+"limité",
+2.868
+]
+]
+},
+{
+"id": "06_29",
+"block": "VOIX_06",
+"text": "Ensuite, la seule façon de les avoir, c'est de les racheter à d'autres joueurs.",
+"ss": 552.006,
+"to": 556.409,
+"words": [
+[
+"ensuite",
+0.034
+],
+[
+"la",
+0.774
+],
+[
+"seule",
+0.894
+],
+[
+"façon",
+1.114
+],
+[
+"de",
+1.394
+],
+[
+"les",
+1.594
+],
+[
+"avoir",
+1.674
+],
+[
+"c",
+2.334
+],
+[
+"est",
+2.534
+],
+[
+"de",
+2.574
+],
+[
+"les",
+2.694
+],
+[
+"racheter",
+2.774
+],
+[
+"à",
+3.154
+],
+[
+"d",
+3.314
+],
+[
+"autres",
+3.454
+],
+[
+"joueurs",
+3.594
+]
+]
+},
+{
+"id": "06_30",
+"block": "VOIX_06",
+"text": "Et les prix explosent.",
+"ss": 556.409,
+"to": 558.127,
+"words": [
+[
+"et",
+0.051
+],
+[
+"les",
+0.151
+],
+[
+"prix",
+0.271
+],
+[
+"explosent",
+0.511
+]
+]
+},
+{
+"id": "06_31",
+"block": "VOIX_06",
+"text": "En deux mille vingt et un, People Make Games citait un chapeau bleu à paillettes revendu en moyenne quinze mille dollars.",
+"ss": 558.127,
+"to": 564.532,
+"words": [
+[
+"en",
+0.073
+],
+[
+"deux",
+0.173
+],
+[
+"mille",
+0.173
+],
+[
+"vingt",
+0.173
+],
+[
+"et",
+0.173
+],
+[
+"un",
+0.173
+],
+[
+"people",
+1.333
+],
+[
+"make",
+1.493
+],
+[
+"games",
+1.773
+],
+[
+"citait",
+2.113
+],
+[
+"un",
+2.573
+],
+[
+"chapeau",
+2.733
+],
+[
+"bleu",
+3.073
+],
+[
+"à",
+3.293
+],
+[
+"paillettes",
+3.393
+],
+[
+"revendu",
+3.793
+],
+[
+"en",
+4.373
+],
+[
+"moyenne",
+4.473
+],
+[
+"quinze",
+4.873
+],
+[
+"mille",
+5.393
+],
+[
+"dollars",
+5.553
+]
+]
+},
+{
+"id": "06_32",
+"block": "VOIX_06",
+"text": "Quinze mille dollars.",
+"ss": 564.532,
+"to": 566.116,
+"words": [
+[
+"quinze",
+0.008
+],
+[
+"mille",
+0.438
+],
+[
+"dollars",
+0.648
+]
+]
+},
+{
+"id": "06_33",
+"block": "VOIX_06",
+"text": "Pour un chapeau virtuel.",
+"ss": 566.116,
+"to": 567.463,
+"words": [
+[
+"pour",
+-0.056
+],
+[
+"un",
+0.124
+],
+[
+"chapeau",
+0.284
+],
+[
+"virtuel",
+0.604
+]
+]
+},
+{
+"id": "06_34",
+"block": "VOIX_06",
+"text": "Le détail qui compte : selon People Make Games, Roblox prend environ trente pour cent à chaque revente.",
+"ss": 567.725,
+"to": 573.807,
+"words": [
+[
+"le",
+0.175
+],
+[
+"détail",
+0.275
+],
+[
+"qui",
+0.475
+],
+[
+"compte",
+0.655
+],
+[
+"selon",
+1.415
+],
+[
+"people",
+1.655
+],
+[
+"make",
+1.895
+],
+[
+"games",
+2.155
+],
+[
+"roblox",
+3.035
+],
+[
+"prend",
+3.375
+],
+[
+"environ",
+3.595
+],
+[
+"trente",
+3.935
+],
+[
+"pour",
+4.528
+],
+[
+"cent",
+4.662
+],
+[
+"à",
+4.795
+],
+[
+"chaque",
+5.035
+],
+[
+"revente",
+5.255
+]
+]
+},
+{
+"id": "06_35",
+"block": "VOIX_06",
+"text": "Donc plus les prix sont fous, plus Roblox gagne.",
+"ss": 573.807,
+"to": 576.679,
+"words": [
+[
+"donc",
+-0.107
+],
+[
+"plus",
+0.173
+],
+[
+"les",
+0.513
+],
+[
+"prix",
+0.713
+],
+[
+"sont",
+0.853
+],
+[
+"fous",
+1.053
+],
+[
+"plus",
+1.753
+],
+[
+"roblox",
+1.853
+],
+[
+"gagne",
+2.253
+]
+]
+},
+{
+"id": "06_36",
+"block": "VOIX_06",
+"text": "Et chaque objet a sa courbe de prix, son prix d'origine, son historique.",
+"ss": 576.679,
+"to": 580.874,
+"words": [
+[
+"et",
+0.061
+],
+[
+"chaque",
+0.141
+],
+[
+"objet",
+0.381
+],
+[
+"a",
+0.781
+],
+[
+"sa",
+1.001
+],
+[
+"courbe",
+1.141
+],
+[
+"de",
+1.461
+],
+[
+"prix",
+1.641
+],
+[
+"son",
+2.221
+],
+[
+"prix",
+2.341
+],
+[
+"d",
+2.521
+],
+[
+"origine",
+2.661
+],
+[
+"son",
+3.401
+],
+[
+"historique",
+3.481
+]
+]
+},
+{
+"id": "06_37",
+"block": "VOIX_06",
+"text": "Exactement comme une action en Bourse.",
+"ss": 581.303,
+"to": 583.174,
+"words": [
+[
+"exactement",
+0.137
+],
+[
+"comme",
+0.617
+],
+[
+"une",
+0.837
+],
+[
+"action",
+0.977
+],
+[
+"en",
+1.197
+],
+[
+"bourse",
+1.417
+]
+]
+},
+{
+"id": "06_38",
+"block": "VOIX_06",
+"text": "Sauf qu'ici, une grande partie des joueurs sont des enfants.",
+"ss": 583.174,
+"to": 586.876,
+"words": [
+[
+"sauf",
+0.226
+],
+[
+"qu",
+0.446
+],
+[
+"ici",
+0.626
+],
+[
+"une",
+1.266
+],
+[
+"grande",
+1.406
+],
+[
+"partie",
+1.666
+],
+[
+"des",
+1.926
+],
+[
+"joueurs",
+2.146
+],
+[
+"sont",
+2.486
+],
+[
+"des",
+2.706
+],
+[
+"enfants",
+2.846
+]
+]
+},
+{
+"id": "06_39",
+"block": "VOIX_06",
+"text": "Les plateformes de trading pour adultes ont l'obligation de prévenir qu'on peut perdre de l'argent.",
+"ss": 586.876,
+"to": 591.323,
+"words": [
+[
+"les",
+0.044
+],
+[
+"plateformes",
+0.144
+],
+[
+"de",
+0.564
+],
+[
+"trading",
+0.684
+],
+[
+"pour",
+0.904
+],
+[
+"adultes",
+1.224
+],
+[
+"ont",
+1.664
+],
+[
+"l",
+1.844
+],
+[
+"obligation",
+2.004
+],
+[
+"de",
+2.504
+],
+[
+"prévenir",
+2.704
+],
+[
+"qu",
+3.124
+],
+[
+"on",
+3.364
+],
+[
+"peut",
+3.404
+],
+[
+"perdre",
+3.544
+],
+[
+"de",
+3.784
+],
+[
+"l",
+4.004
+],
+[
+"argent",
+4.064
+]
+]
+},
+{
+"id": "06_40",
+"block": "VOIX_06",
+"text": "Selon People Make Games, sur cette boutique, en deux mille vingt et un, il n'y avait aucun avertissement de ce genre.",
+"ss": 591.323,
+"to": 598.076,
+"words": [
+[
+"selon",
+-0.143
+],
+[
+"people",
+0.637
+],
+[
+"make",
+0.917
+],
+[
+"games",
+1.197
+],
+[
+"sur",
+1.917
+],
+[
+"cette",
+2.017
+],
+[
+"boutique",
+2.217
+],
+[
+"en",
+2.957
+],
+[
+"deux",
+3.057
+],
+[
+"mille",
+3.057
+],
+[
+"vingt",
+3.057
+],
+[
+"et",
+3.057
+],
+[
+"un",
+3.057
+],
+[
+"il",
+4.217
+],
+[
+"n",
+4.317
+],
+[
+"y",
+4.457
+],
+[
+"avait",
+4.477
+],
+[
+"aucun",
+4.657
+],
+[
+"avertissement",
+5.217
+],
+[
+"de",
+5.797
+],
+[
+"ce",
+5.957
+],
+[
+"genre",
+6.057
+]
+]
+},
+{
+"id": "06_41",
+"block": "VOIX_06",
+"text": "Et quand un enfant de treize ans tombe dans ce casino, voilà ce que ça peut donner.",
+"ss": 598.076,
+"to": 602.17,
+"words": [
+[
+"et",
+0.024
+],
+[
+"quand",
+0.164
+],
+[
+"un",
+0.324
+],
+[
+"enfant",
+0.504
+],
+[
+"de",
+0.744
+],
+[
+"treize",
+0.904
+],
+[
+"ans",
+1.224
+],
+[
+"tombe",
+1.384
+],
+[
+"dans",
+1.684
+],
+[
+"ce",
+1.824
+],
+[
+"casino",
+1.984
+],
+[
+"voilà",
+3.004
+],
+[
+"ce",
+3.164
+],
+[
+"que",
+3.344
+],
+[
+"ça",
+3.444
+],
+[
+"peut",
+3.564
+],
+[
+"donner",
+3.704
+]
+]
+},
+{
+"id": "07_01",
+"block": "VOIX_07",
+"text": "Cette histoire, c'est People Make Games qui l'a racontée.",
+"ss": 602.645,
+"to": 605.765,
+"words": [
+[
+"cette",
+0.055
+],
+[
+"histoire",
+0.215
+],
+[
+"c",
+0.955
+],
+[
+"est",
+1.115
+],
+[
+"people",
+1.175
+],
+[
+"make",
+1.435
+],
+[
+"games",
+1.695
+],
+[
+"qui",
+2.035
+],
+[
+"l",
+2.195
+],
+[
+"a",
+2.315
+],
+[
+"racontée",
+2.805
+]
+]
+},
+{
+"id": "07_02",
+"block": "VOIX_07",
+"text": "Celle de Jack, un ado australien.",
+"ss": 605.765,
+"to": 608.287,
+"words": [
+[
+"celle",
+0.155
+],
+[
+"de",
+0.255
+],
+[
+"jack",
+0.435
+],
+[
+"un",
+1.135
+],
+[
+"ado",
+1.415
+],
+[
+"australien",
+1.555
+]
+]
+},
+{
+"id": "07_03",
+"block": "VOIX_07",
+"text": "Un.",
+"ss": 608.287,
+"to": 608.709,
+"words": [
+[
+"un",
+0.053
+]
+]
+},
+{
+"id": "07_04",
+"block": "VOIX_07",
+"text": "À treize ans, Jack réussit ce que des millions d'enfants rêvent de faire : son jeu devient un petit succès.",
+"ss": 609.047,
+"to": 615.165,
+"words": [
+[
+"à",
+0.093
+],
+[
+"treize",
+0.153
+],
+[
+"ans",
+0.413
+],
+[
+"jack",
+1.033
+],
+[
+"réussit",
+1.193
+],
+[
+"ce",
+1.653
+],
+[
+"que",
+1.833
+],
+[
+"des",
+1.953
+],
+[
+"millions",
+2.093
+],
+[
+"d",
+2.473
+],
+[
+"enfants",
+2.693
+],
+[
+"rêvent",
+2.953
+],
+[
+"de",
+3.133
+],
+[
+"faire",
+3.313
+],
+[
+"son",
+4.073
+],
+[
+"jeu",
+4.233
+],
+[
+"devient",
+4.513
+],
+[
+"un",
+4.953
+],
+[
+"petit",
+5.173
+],
+[
+"succès",
+5.333
+]
+]
+},
+{
+"id": "07_05",
+"block": "VOIX_07",
+"text": "Il gagne deux cent mille Robux.",
+"ss": 615.165,
+"to": 617.447,
+"words": [
+[
+"il",
+-0.025
+],
+[
+"gagne",
+0.255
+],
+[
+"deux",
+0.535
+],
+[
+"cent",
+1.102
+],
+[
+"mille",
+1.188
+],
+[
+"robux",
+1.275
+]
+]
+},
+{
+"id": "07_06",
+"block": "VOIX_07",
+"text": "Deux.",
+"ss": 617.447,
+"to": 618.196,
+"words": [
+[
+"deux",
+-0.087
+]
+]
+},
+{
+"id": "07_07",
+"block": "VOIX_07",
+"text": "Au lieu de les retirer, il les dépense.",
+"ss": 618.196,
+"to": 620.456,
+"words": [
+[
+"au",
+0.084
+],
+[
+"lieu",
+0.164
+],
+[
+"de",
+0.284
+],
+[
+"les",
+0.384
+],
+[
+"retirer",
+0.464
+],
+[
+"il",
+1.194
+],
+[
+"les",
+1.424
+],
+[
+"dépense",
+1.844
+]
+]
+},
+{
+"id": "07_08",
+"block": "VOIX_07",
+"text": "Des visages, un chapeau, un gros objet de collection qu'il regardait depuis des années.",
+"ss": 620.456,
+"to": 625.761,
+"words": [
+[
+"des",
+-0.116
+],
+[
+"visages",
+0.364
+],
+[
+"un",
+1.244
+],
+[
+"chapeau",
+1.324
+],
+[
+"un",
+2.204
+],
+[
+"gros",
+2.344
+],
+[
+"objet",
+2.584
+],
+[
+"de",
+2.924
+],
+[
+"collection",
+3.024
+],
+[
+"qu",
+3.404
+],
+[
+"il",
+3.624
+],
+[
+"regardait",
+3.664
+],
+[
+"depuis",
+4.124
+],
+[
+"des",
+4.344
+],
+[
+"années",
+4.644
+]
+]
+},
+{
+"id": "07_09",
+"block": "VOIX_07",
+"text": "Problème : à l'époque, il fallait cent mille Robux pour retirer de l'argent.",
+"ss": 625.761,
+"to": 630.008,
+"words": [
+[
+"problème",
+-0.001
+],
+[
+"à",
+0.669
+],
+[
+"l",
+0.939
+],
+[
+"époque",
+1.019
+],
+[
+"il",
+1.619
+],
+[
+"fallait",
+1.699
+],
+[
+"cent",
+1.899
+],
+[
+"mille",
+2.389
+],
+[
+"robux",
+2.479
+],
+[
+"pour",
+2.819
+],
+[
+"retirer",
+3.079
+],
+[
+"de",
+3.479
+],
+[
+"l",
+3.559
+],
+[
+"argent",
+3.639
+]
+]
+},
+{
+"id": "07_10",
+"block": "VOIX_07",
+"text": "En dépensant, il passe sous le minimum.",
+"ss": 630.008,
+"to": 632.487,
+"words": [
+[
+"en",
+0.012
+],
+[
+"dépensant",
+0.152
+],
+[
+"il",
+1.032
+],
+[
+"passe",
+1.132
+],
+[
+"sous",
+1.372
+],
+[
+"le",
+1.692
+],
+[
+"minimum",
+1.812
+]
+]
+},
+{
+"id": "07_11",
+"block": "VOIX_07",
+"text": "Ce qui aurait pu être environ mille dollars australiens devient…",
+"ss": 632.487,
+"to": 635.486,
+"words": [
+[
+"ce",
+0.193
+],
+[
+"qui",
+0.293
+],
+[
+"aurait",
+0.433
+],
+[
+"pu",
+0.593
+],
+[
+"être",
+0.753
+],
+[
+"environ",
+0.953
+],
+[
+"mille",
+1.293
+],
+[
+"dollars",
+1.906
+],
+[
+"australiens",
+2.2
+],
+[
+"devient",
+2.493
+]
+]
+},
+{
+"id": "07_12",
+"block": "VOIX_07",
+"text": "zéro.",
+"ss": 635.486,
+"to": 637.076,
+"words": [
+[
+"zéro",
+0.094
+]
+]
+},
+{
+"id": "07_13",
+"block": "VOIX_07",
+"text": "Trois.",
+"ss": 637.076,
+"to": 637.921,
+"words": [
+[
+"trois",
+0.024
+]
+]
+},
+{
+"id": "07_14",
+"block": "VOIX_07",
+"text": "Un développeur qu'il prenait pour un ami lui envoie un fichier.",
+"ss": 637.921,
+"to": 641.047,
+"words": [
+[
+"un",
+0.039
+],
+[
+"développeur",
+0.119
+],
+[
+"qu",
+0.659
+],
+[
+"il",
+0.759
+],
+[
+"prenait",
+0.799
+],
+[
+"pour",
+1.119
+],
+[
+"un",
+1.259
+],
+[
+"ami",
+1.439
+],
+[
+"lui",
+1.699
+],
+[
+"envoie",
+1.959
+],
+[
+"un",
+2.259
+],
+[
+"fichier",
+2.439
+]
+]
+},
+{
+"id": "07_15",
+"block": "VOIX_07",
+"text": "Le fichier est piégé.",
+"ss": 641.047,
+"to": 642.565,
+"words": [
+[
+"le",
+0.033
+],
+[
+"fichier",
+0.173
+],
+[
+"est",
+0.593
+],
+[
+"piégé",
+0.873
+]
+]
+},
+{
+"id": "07_16",
+"block": "VOIX_07",
+"text": "Son compte est piraté, ses objets sont revendus.",
+"ss": 642.565,
+"to": 645.49,
+"words": [
+[
+"son",
+0.095
+],
+[
+"compte",
+0.255
+],
+[
+"est",
+0.575
+],
+[
+"piraté",
+0.775
+],
+[
+"ses",
+1.635
+],
+[
+"objets",
+1.735
+],
+[
+"sont",
+2.095
+],
+[
+"revendus",
+2.275
+]
+]
+},
+{
+"id": "07_17",
+"block": "VOIX_07",
+"text": "Selon Jack, Roblox lui aurait répondu à plusieurs reprises qu'il ne pouvait rien faire.",
+"ss": 645.49,
+"to": 650.321,
+"words": [
+[
+"selon",
+-0.13
+],
+[
+"jack",
+0.49
+],
+[
+"roblox",
+1.23
+],
+[
+"lui",
+1.63
+],
+[
+"aurait",
+1.77
+],
+[
+"répondu",
+1.95
+],
+[
+"à",
+2.43
+],
+[
+"plusieurs",
+2.53
+],
+[
+"reprises",
+2.87
+],
+[
+"qu",
+3.47
+],
+[
+"il",
+3.59
+],
+[
+"ne",
+3.65
+],
+[
+"pouvait",
+3.77
+],
+[
+"rien",
+3.97
+],
+[
+"faire",
+4.27
+]
+]
+},
+{
+"id": "07_18",
+"block": "VOIX_07",
+"text": "Quatre.",
+"ss": 650.574,
+"to": 651.327,
+"words": [
+[
+"quatre",
+0.226
+]
+]
+},
+{
+"id": "07_19",
+"block": "VOIX_07",
+"text": "Il lui reste son jeu, au moins ?",
+"ss": 651.327,
+"to": 653.126,
+"words": [
+[
+"il",
+0.053
+],
+[
+"lui",
+0.153
+],
+[
+"reste",
+0.253
+],
+[
+"son",
+0.493
+],
+[
+"jeu",
+0.753
+],
+[
+"au",
+1.113
+],
+[
+"moins",
+1.233
+]
+]
+},
+{
+"id": "07_20",
+"block": "VOIX_07",
+"text": "Non.",
+"ss": 653.126,
+"to": 653.767,
+"words": [
+[
+"non",
+0.094
+]
+]
+},
+{
+"id": "07_21",
+"block": "VOIX_07",
+"text": "Son jeu est supprimé, parce qu'il contenait un élément pris dans la bibliothèque officielle de Roblox…",
+"ss": 653.767,
+"to": 659.117,
+"words": [
+[
+"son",
+0.153
+],
+[
+"jeu",
+0.273
+],
+[
+"est",
+0.533
+],
+[
+"supprimé",
+0.753
+],
+[
+"parce",
+1.533
+],
+[
+"qu",
+1.713
+],
+[
+"il",
+1.833
+],
+[
+"contenait",
+1.873
+],
+[
+"un",
+2.273
+],
+[
+"élément",
+2.393
+],
+[
+"pris",
+2.693
+],
+[
+"dans",
+2.993
+],
+[
+"la",
+3.113
+],
+[
+"bibliothèque",
+3.253
+],
+[
+"officielle",
+3.813
+],
+[
+"de",
+4.373
+],
+[
+"roblox",
+4.533
+]
+]
+},
+{
+"id": "07_22",
+"block": "VOIX_07",
+"text": "élément que quelqu'un d'autre y avait mis sans en avoir le droit.",
+"ss": 659.117,
+"to": 662.572,
+"words": [
+[
+"élément",
+-0.057
+],
+[
+"que",
+0.383
+],
+[
+"quelqu",
+0.603
+],
+[
+"un",
+0.843
+],
+[
+"d",
+1.063
+],
+[
+"autre",
+1.163
+],
+[
+"y",
+1.303
+],
+[
+"avait",
+1.443
+],
+[
+"mis",
+1.583
+],
+[
+"sans",
+1.843
+],
+[
+"en",
+2.263
+],
+[
+"avoir",
+2.463
+],
+[
+"le",
+2.643
+],
+[
+"droit",
+2.823
+]
+]
+},
+{
+"id": "07_23",
+"block": "VOIX_07",
+"text": "Un succès, deux cent mille Robux, et à l'arrivée : zéro dollar, plus d'objets, plus de jeu.",
+"ss": 662.572,
+"to": 668.728,
+"words": [
+[
+"un",
+-0.012
+],
+[
+"succès",
+0.148
+],
+[
+"deux",
+0.968
+],
+[
+"cent",
+1.328
+],
+[
+"mille",
+1.408
+],
+[
+"robux",
+1.488
+],
+[
+"et",
+1.888
+],
+[
+"à",
+2.368
+],
+[
+"l",
+2.488
+],
+[
+"arrivée",
+2.548
+],
+[
+"zéro",
+3.348
+],
+[
+"dollar",
+3.948
+],
+[
+"plus",
+4.328
+],
+[
+"d",
+4.488
+],
+[
+"objets",
+4.628
+],
+[
+"plus",
+5.308
+],
+[
+"de",
+5.368
+],
+[
+"jeu",
+5.858
+]
+]
+},
+{
+"id": "07_24",
+"block": "VOIX_07",
+"text": "Selon People Make Games, Jack est passé à un autre logiciel de création de jeux.",
+"ss": 668.728,
+"to": 673.161,
+"words": [
+[
+"selon",
+0.012
+],
+[
+"people",
+0.332
+],
+[
+"make",
+0.592
+],
+[
+"games",
+0.872
+],
+[
+"jack",
+1.732
+],
+[
+"est",
+1.912
+],
+[
+"passé",
+2.072
+],
+[
+"à",
+2.272
+],
+[
+"un",
+2.472
+],
+[
+"autre",
+2.592
+],
+[
+"logiciel",
+2.852
+],
+[
+"de",
+3.392
+],
+[
+"création",
+3.552
+],
+[
+"de",
+3.972
+],
+[
+"jeux",
+4.232
+]
+]
+},
+{
+"id": "07_25",
+"block": "VOIX_07",
+"text": "Avec un taux de rachat aussi bas, une partie de la communauté a trouvé un autre chemin.",
+"ss": 673.161,
+"to": 678.287,
+"words": [
+[
+"avec",
+-0.101
+],
+[
+"un",
+0.439
+],
+[
+"taux",
+0.699
+],
+[
+"de",
+0.819
+],
+[
+"rachat",
+0.939
+],
+[
+"aussi",
+1.279
+],
+[
+"bas",
+1.599
+],
+[
+"une",
+2.259
+],
+[
+"partie",
+2.379
+],
+[
+"de",
+2.679
+],
+[
+"la",
+2.879
+],
+[
+"communauté",
+2.979
+],
+[
+"a",
+3.419
+],
+[
+"trouvé",
+3.759
+],
+[
+"un",
+4.019
+],
+[
+"autre",
+4.179
+],
+[
+"chemin",
+4.439
+]
+]
+},
+{
+"id": "07_26",
+"block": "VOIX_07",
+"text": "People Make Games a décrit tout un marché noir : des sites où les joueurs se revendent directement des Robux et des objets, pour éviter la part de Roblox et son mauvais taux.",
+"ss": 678.287,
+"to": 687.565,
+"words": [
+[
+"people",
+0.033
+],
+[
+"make",
+0.233
+],
+[
+"games",
+0.533
+],
+[
+"a",
+0.933
+],
+[
+"décrit",
+1.173
+],
+[
+"tout",
+1.493
+],
+[
+"un",
+1.713
+],
+[
+"marché",
+1.913
+],
+[
+"noir",
+2.133
+],
+[
+"des",
+2.953
+],
+[
+"sites",
+3.073
+],
+[
+"où",
+3.373
+],
+[
+"les",
+3.633
+],
+[
+"joueurs",
+3.753
+],
+[
+"se",
+4.033
+],
+[
+"revendent",
+4.213
+],
+[
+"directement",
+4.593
+],
+[
+"des",
+5.093
+],
+[
+"robux",
+5.353
+],
+[
+"et",
+5.653
+],
+[
+"des",
+5.853
+],
+[
+"objets",
+6.013
+],
+[
+"pour",
+6.553
+],
+[
+"éviter",
+6.773
+],
+[
+"la",
+7.073
+],
+[
+"part",
+7.253
+],
+[
+"de",
+7.473
+],
+[
+"roblox",
+7.613
+],
+[
+"et",
+8.093
+],
+[
+"son",
+8.313
+],
+[
+"mauvais",
+8.473
+],
+[
+"taux",
+8.713
+]
+]
+},
+{
+"id": "07_27",
+"block": "VOIX_07",
+"text": "Je ne te donnerai aucun nom, et je te déconseille fortement d'y aller.",
+"ss": 687.565,
+"to": 691.205,
+"words": [
+[
+"je",
+0.035
+],
+[
+"ne",
+0.175
+],
+[
+"te",
+0.295
+],
+[
+"donnerai",
+0.375
+],
+[
+"aucun",
+0.755
+],
+[
+"nom",
+1.055
+],
+[
+"et",
+1.335
+],
+[
+"je",
+1.695
+],
+[
+"te",
+1.835
+],
+[
+"déconseille",
+1.955
+],
+[
+"fortement",
+2.455
+],
+[
+"d",
+3.015
+],
+[
+"y",
+3.175
+],
+[
+"aller",
+3.195
+]
+]
+},
+{
+"id": "07_28",
+"block": "VOIX_07",
+"text": "C'est interdit par les règles de Roblox, ton compte peut être banni, et ces sites sont un terrain de jeu pour les arnaqueurs et les virus.",
+"ss": 691.205,
+"to": 698.485,
+"words": [
+[
+"c",
+0.075
+],
+[
+"est",
+0.195
+],
+[
+"interdit",
+0.255
+],
+[
+"par",
+0.755
+],
+[
+"les",
+0.935
+],
+[
+"règles",
+1.055
+],
+[
+"de",
+1.295
+],
+[
+"roblox",
+1.435
+],
+[
+"ton",
+2.235
+],
+[
+"compte",
+2.395
+],
+[
+"peut",
+2.695
+],
+[
+"être",
+2.895
+],
+[
+"banni",
+3.075
+],
+[
+"et",
+3.815
+],
+[
+"ces",
+3.915
+],
+[
+"sites",
+4.035
+],
+[
+"sont",
+4.295
+],
+[
+"un",
+4.475
+],
+[
+"terrain",
+4.675
+],
+[
+"de",
+4.935
+],
+[
+"jeu",
+5.115
+],
+[
+"pour",
+5.255
+],
+[
+"les",
+5.435
+],
+[
+"arnaqueurs",
+5.555
+],
+[
+"et",
+6.195
+],
+[
+"les",
+6.355
+],
+[
+"virus",
+6.475
+]
+]
+},
+{
+"id": "07_29",
+"block": "VOIX_07",
+"text": "Mais leur existence en dit long : quand une monnaie est rachetée trop bas, les gens cherchent à contourner le système.",
+"ss": 698.485,
+"to": 704.316,
+"words": [
+[
+"mais",
+-0.005
+],
+[
+"leur",
+0.215
+],
+[
+"existence",
+0.315
+],
+[
+"en",
+0.755
+],
+[
+"dit",
+1.055
+],
+[
+"long",
+1.195
+],
+[
+"quand",
+1.395
+],
+[
+"une",
+1.875
+],
+[
+"monnaie",
+2.095
+],
+[
+"est",
+2.415
+],
+[
+"rachetée",
+2.555
+],
+[
+"trop",
+2.875
+],
+[
+"bas",
+3.095
+],
+[
+"les",
+3.655
+],
+[
+"gens",
+3.755
+],
+[
+"cherchent",
+3.975
+],
+[
+"à",
+4.375
+],
+[
+"contourner",
+4.455
+],
+[
+"le",
+4.915
+],
+[
+"système",
+5.015
+]
+]
+},
+{
+"id": "08_01",
+"block": "VOIX_08",
+"text": "Et parfois, ce ne sont pas les créateurs qui paient le prix.",
+"ss": 704.316,
+"to": 707.326,
+"words": [
+[
+"et",
+0.064
+],
+[
+"parfois",
+0.144
+],
+[
+"ce",
+0.904
+],
+[
+"ne",
+1.044
+],
+[
+"sont",
+1.144
+],
+[
+"pas",
+1.264
+],
+[
+"les",
+1.424
+],
+[
+"créateurs",
+1.564
+],
+[
+"qui",
+1.964
+],
+[
+"paient",
+2.184
+],
+[
+"le",
+2.324
+],
+[
+"prix",
+2.464
+]
+]
+},
+{
+"id": "08_02",
+"block": "VOIX_08",
+"text": "Ce sont les parents.",
+"ss": 707.326,
+"to": 708.29,
+"words": [
+[
+"ce",
+0.094
+],
+[
+"sont",
+0.194
+],
+[
+"les",
+0.374
+],
+[
+"parents",
+0.514
+]
+]
+},
+{
+"id": "08_03",
+"block": "VOIX_08",
+"text": "Novembre deux mille vingt-six, à Halifax, au Canada.",
+"ss": 708.75,
+"to": 712.115,
+"words": [
+[
+"novembre",
+0.25
+],
+[
+"deux",
+0.73
+],
+[
+"mille",
+0.73
+],
+[
+"vingt",
+0.73
+],
+[
+"six",
+0.73
+],
+[
+"à",
+1.21
+],
+[
+"halifax",
+1.73
+],
+[
+"au",
+2.31
+],
+[
+"canada",
+2.75
+]
+]
+},
+{
+"id": "08_04",
+"block": "VOIX_08",
+"text": "Un garçon de neuf ans dépense environ vingt-huit mille dollars canadiens dans des jeux, pendant l'été, sur l'iPad familial relié au compte Apple Pay.",
+"ss": 712.115,
+"to": 720.445,
+"words": [
+[
+"un",
+0.085
+],
+[
+"garçon",
+0.185
+],
+[
+"de",
+0.465
+],
+[
+"neuf",
+0.625
+],
+[
+"ans",
+0.865
+],
+[
+"dépense",
+1.085
+],
+[
+"environ",
+1.545
+],
+[
+"vingt",
+1.965
+],
+[
+"huit",
+1.965
+],
+[
+"mille",
+2.552
+],
+[
+"dollars",
+2.718
+],
+[
+"canadiens",
+2.885
+],
+[
+"dans",
+3.505
+],
+[
+"des",
+3.645
+],
+[
+"jeux",
+3.845
+],
+[
+"pendant",
+4.325
+],
+[
+"l",
+4.525
+],
+[
+"été",
+4.705
+],
+[
+"sur",
+5.285
+],
+[
+"l",
+5.425
+],
+[
+"ipad",
+5.565
+],
+[
+"familial",
+5.785
+],
+[
+"relié",
+6.405
+],
+[
+"au",
+6.905
+],
+[
+"compte",
+7.045
+],
+[
+"apple",
+7.265
+],
+[
+"pay",
+7.585
+]
+]
+},
+{
+"id": "08_05",
+"block": "VOIX_08",
+"text": "Sur ces vingt-huit mille dollars, environ vingt mille sont partis sur Roblox.",
+"ss": 720.445,
+"to": 724.916,
+"words": [
+[
+"sur",
+0.055
+],
+[
+"ces",
+0.215
+],
+[
+"vingt",
+0.375
+],
+[
+"huit",
+0.375
+],
+[
+"mille",
+0.995
+],
+[
+"dollars",
+1.335
+],
+[
+"environ",
+1.675
+],
+[
+"vingt",
+1.975
+],
+[
+"mille",
+2.475
+],
+[
+"sont",
+2.595
+],
+[
+"partis",
+2.915
+],
+[
+"sur",
+3.195
+],
+[
+"roblox",
+3.435
+]
+]
+},
+{
+"id": "08_06",
+"block": "VOIX_08",
+"text": "La plupart des autres éditeurs ont accepté de rembourser.",
+"ss": 724.916,
+"to": 728.125,
+"words": [
+[
+"la",
+-0.036
+],
+[
+"plupart",
+0.124
+],
+[
+"des",
+0.324
+],
+[
+"autres",
+0.604
+],
+[
+"éditeurs",
+0.844
+],
+[
+"ont",
+1.484
+],
+[
+"accepté",
+1.684
+],
+[
+"de",
+2.164
+],
+[
+"rembourser",
+2.284
+]
+]
+},
+{
+"id": "08_07",
+"block": "VOIX_08",
+"text": "Roblox, selon CTV News, a répondu que les achats avaient été faits via un tiers, et a invité la famille à se tourner vers le vendeur, donc Apple.",
+"ss": 728.125,
+"to": 737.523,
+"words": [
+[
+"roblox",
+0.115
+],
+[
+"selon",
+0.735
+],
+[
+"ctv",
+1.448
+],
+[
+"news",
+1.862
+],
+[
+"a",
+2.275
+],
+[
+"répondu",
+2.395
+],
+[
+"que",
+2.795
+],
+[
+"les",
+2.955
+],
+[
+"achats",
+3.095
+],
+[
+"avaient",
+3.415
+],
+[
+"été",
+3.595
+],
+[
+"faits",
+3.815
+],
+[
+"via",
+4.155
+],
+[
+"un",
+4.295
+],
+[
+"tiers",
+4.535
+],
+[
+"et",
+4.815
+],
+[
+"a",
+5.455
+],
+[
+"invité",
+5.555
+],
+[
+"la",
+5.875
+],
+[
+"famille",
+6.035
+],
+[
+"à",
+6.395
+],
+[
+"se",
+6.635
+],
+[
+"tourner",
+6.775
+],
+[
+"vers",
+7.075
+],
+[
+"le",
+7.235
+],
+[
+"vendeur",
+7.355
+],
+[
+"donc",
+8.135
+],
+[
+"apple",
+8.355
+]
+]
+},
+{
+"id": "08_08",
+"block": "VOIX_08",
+"text": "À l'heure où on enregistre cette vidéo, aucun remboursement de la part de Roblox n'a été annoncé publiquement.",
+"ss": 737.523,
+"to": 743.457,
+"words": [
+[
+"à",
+-0.143
+],
+[
+"l",
+0.237
+],
+[
+"heure",
+0.277
+],
+[
+"où",
+0.397
+],
+[
+"on",
+0.517
+],
+[
+"enregistre",
+0.617
+],
+[
+"cette",
+1.097
+],
+[
+"vidéo",
+1.277
+],
+[
+"aucun",
+2.117
+],
+[
+"remboursement",
+2.437
+],
+[
+"de",
+3.057
+],
+[
+"la",
+3.177
+],
+[
+"part",
+3.277
+],
+[
+"de",
+3.457
+],
+[
+"roblox",
+3.577
+],
+[
+"n",
+4.057
+],
+[
+"a",
+4.277
+],
+[
+"été",
+4.317
+],
+[
+"annoncé",
+4.457
+],
+[
+"publiquement",
+4.837
+]
+]
+},
+{
+"id": "08_09",
+"block": "VOIX_08",
+"text": "Si tu as des petits frères ou des petites sœurs : les parents peuvent fixer une limite de dépenses dans les réglages de Roblox, et bloquer les achats sur iPhone et Android.",
+"ss": 743.457,
+"to": 752.085,
+"words": [
+[
+"si",
+0.043
+],
+[
+"tu",
+0.223
+],
+[
+"as",
+0.323
+],
+[
+"des",
+0.423
+],
+[
+"petits",
+0.543
+],
+[
+"frères",
+0.763
+],
+[
+"ou",
+1.103
+],
+[
+"des",
+1.263
+],
+[
+"petites",
+1.363
+],
+[
+"sœurs",
+2.023
+],
+[
+"les",
+2.463
+],
+[
+"parents",
+2.563
+],
+[
+"peuvent",
+2.803
+],
+[
+"fixer",
+3.043
+],
+[
+"une",
+3.463
+],
+[
+"limite",
+3.583
+],
+[
+"de",
+3.883
+],
+[
+"dépenses",
+4.233
+],
+[
+"dans",
+4.423
+],
+[
+"les",
+4.603
+],
+[
+"réglages",
+4.723
+],
+[
+"de",
+5.043
+],
+[
+"roblox",
+5.183
+],
+[
+"et",
+5.723
+],
+[
+"bloquer",
+6.143
+],
+[
+"les",
+6.483
+],
+[
+"achats",
+6.643
+],
+[
+"sur",
+6.943
+],
+[
+"iphone",
+7.143
+],
+[
+"et",
+7.523
+],
+[
+"android",
+7.783
+]
+]
+},
+{
+"id": "08_10",
+"block": "VOIX_08",
+"text": "Ça prend deux minutes.",
+"ss": 752.085,
+"to": 753.525,
+"words": [
+[
+"ça",
+-0.085
+],
+[
+"prend",
+0.195
+],
+[
+"deux",
+0.375
+],
+[
+"minutes",
+0.675
+]
+]
+},
+{
+"id": "08_11",
+"block": "VOIX_08",
+"text": "Et en deux mille vingt-six, la machine se grippe.",
+"ss": 753.525,
+"to": 756.25,
+"words": [
+[
+"et",
+-0.025
+],
+[
+"en",
+0.135
+],
+[
+"deux",
+0.235
+],
+[
+"mille",
+0.235
+],
+[
+"vingt",
+0.235
+],
+[
+"six",
+0.235
+],
+[
+"la",
+1.495
+],
+[
+"machine",
+1.615
+],
+[
+"se",
+1.975
+],
+[
+"grippe",
+2.235
+]
+]
+},
+{
+"id": "08_12",
+"block": "VOIX_08",
+"text": "Entre juillet et septembre deux mille vingt-six, Roblox passe d'environ cent cinquante et un millions de joueurs par jour, un an plus tôt, à cent trente-huit millions.",
+"ss": 756.25,
+"to": 765.333,
+"words": [
+[
+"entre",
+-0.15
+],
+[
+"juillet",
+0.57
+],
+[
+"et",
+1.03
+],
+[
+"septembre",
+1.19
+],
+[
+"deux",
+1.63
+],
+[
+"mille",
+1.63
+],
+[
+"vingt",
+1.63
+],
+[
+"six",
+1.63
+],
+[
+"roblox",
+2.91
+],
+[
+"passe",
+3.29
+],
+[
+"d",
+3.55
+],
+[
+"environ",
+3.69
+],
+[
+"cent",
+3.93
+],
+[
+"cinquante",
+3.93
+],
+[
+"et",
+3.93
+],
+[
+"un",
+3.93
+],
+[
+"millions",
+4.93
+],
+[
+"de",
+5.25
+],
+[
+"joueurs",
+5.47
+],
+[
+"par",
+5.73
+],
+[
+"jour",
+5.91
+],
+[
+"un",
+6.47
+],
+[
+"an",
+6.63
+],
+[
+"plus",
+6.75
+],
+[
+"tôt",
+6.89
+],
+[
+"à",
+7.51
+],
+[
+"cent",
+7.63
+],
+[
+"trente",
+7.63
+],
+[
+"huit",
+7.63
+],
+[
+"millions",
+8.35
+]
+]
+},
+{
+"id": "08_13",
+"block": "VOIX_08",
+"text": "Moins neuf pour cent.",
+"ss": 765.333,
+"to": 766.441,
+"words": [
+[
+"moins",
+-0.053
+],
+[
+"neuf",
+0.227
+],
+[
+"pour",
+1.167
+],
+[
+"cent",
+1.167
+]
+]
+},
+{
+"id": "08_14",
+"block": "VOIX_08",
+"text": "Les achats de Robux baissent de douze pour cent.",
+"ss": 766.441,
+"to": 769.204,
+"words": [
+[
+"les",
+0.059
+],
+[
+"achats",
+0.519
+],
+[
+"de",
+0.799
+],
+[
+"robux",
+0.919
+],
+[
+"baissent",
+1.299
+],
+[
+"de",
+1.779
+],
+[
+"douze",
+1.939
+],
+[
+"pour",
+2.779
+],
+[
+"cent",
+2.779
+]
+]
+},
+{
+"id": "08_15",
+"block": "VOIX_08",
+"text": "Le nombre de joueurs qui paient baisse de seize pour cent.",
+"ss": 769.204,
+"to": 772.327,
+"words": [
+[
+"le",
+0.016
+],
+[
+"nombre",
+0.436
+],
+[
+"de",
+0.676
+],
+[
+"joueurs",
+0.876
+],
+[
+"qui",
+1.156
+],
+[
+"paient",
+1.316
+],
+[
+"baisse",
+1.556
+],
+[
+"de",
+2.056
+],
+[
+"seize",
+2.256
+],
+[
+"pour",
+3.176
+],
+[
+"cent",
+3.176
+]
+]
+},
+{
+"id": "08_16",
+"block": "VOIX_08",
+"text": "Roblox explique ça en partie par ses nouvelles vérifications d'âge, et parce que deux mille vingt-cinq avait été une année de folie, donc difficile à battre.",
+"ss": 772.327,
+"to": 781.045,
+"words": [
+[
+"roblox",
+0.053
+],
+[
+"explique",
+0.813
+],
+[
+"ça",
+1.173
+],
+[
+"en",
+1.353
+],
+[
+"partie",
+1.593
+],
+[
+"par",
+1.873
+],
+[
+"ses",
+2.133
+],
+[
+"nouvelles",
+2.273
+],
+[
+"vérifications",
+2.513
+],
+[
+"d",
+3.173
+],
+[
+"âge",
+3.453
+],
+[
+"et",
+4.033
+],
+[
+"parce",
+4.113
+],
+[
+"que",
+4.293
+],
+[
+"deux",
+4.433
+],
+[
+"mille",
+4.433
+],
+[
+"vingt",
+4.433
+],
+[
+"cinq",
+4.433
+],
+[
+"avait",
+5.073
+],
+[
+"été",
+5.513
+],
+[
+"une",
+5.793
+],
+[
+"année",
+5.973
+],
+[
+"de",
+6.153
+],
+[
+"folie",
+6.273
+],
+[
+"donc",
+7.033
+],
+[
+"difficile",
+7.313
+],
+[
+"à",
+7.713
+],
+[
+"battre",
+8.013
+]
+]
+},
+{
+"id": "08_17",
+"block": "VOIX_08",
+"text": "Et pour la fin d'année, Roblox prévoit encore une baisse.",
+"ss": 781.045,
+"to": 784.27,
+"words": [
+[
+"et",
+0.055
+],
+[
+"pour",
+0.155
+],
+[
+"la",
+0.295
+],
+[
+"fin",
+0.415
+],
+[
+"d",
+0.595
+],
+[
+"année",
+0.695
+],
+[
+"roblox",
+1.355
+],
+[
+"prévoit",
+1.755
+],
+[
+"encore",
+2.175
+],
+[
+"une",
+2.495
+],
+[
+"baisse",
+2.735
+]
+]
+},
+{
+"id": "08_18",
+"block": "VOIX_08",
+"text": "Avec un nouveau concurrent dans la pièce : GTA six.",
+"ss": 784.27,
+"to": 788.207,
+"words": [
+[
+"avec",
+-0.15
+],
+[
+"un",
+0.51
+],
+[
+"nouveau",
+0.75
+],
+[
+"concurrent",
+0.99
+],
+[
+"dans",
+1.41
+],
+[
+"la",
+1.63
+],
+[
+"pièce",
+1.73
+],
+[
+"gta",
+2.47
+],
+[
+"six",
+3.45
+]
+]
+},
+{
+"id": "08_19",
+"block": "VOIX_08",
+"text": "Roblox admet lui-même qu'il est difficile de mesurer l'effet de sa sortie.",
+"ss": 788.207,
+"to": 792.485,
+"words": [
+[
+"roblox",
+0.033
+],
+[
+"admet",
+0.663
+],
+[
+"lui",
+0.813
+],
+[
+"même",
+0.973
+],
+[
+"qu",
+1.293
+],
+[
+"il",
+1.533
+],
+[
+"est",
+1.573
+],
+[
+"difficile",
+1.693
+],
+[
+"de",
+2.133
+],
+[
+"mesurer",
+2.393
+],
+[
+"l",
+2.793
+],
+[
+"effet",
+2.953
+],
+[
+"de",
+3.133
+],
+[
+"sa",
+3.253
+],
+[
+"sortie",
+3.393
+]
+]
+},
+{
+"id": "09_01",
+"block": "VOIX_09",
+"text": "Alors, voilà le vrai business de Roblox.",
+"ss": 792.485,
+"to": 795.647,
+"words": [
+[
+"alors",
+0.035
+],
+[
+"voilà",
+0.255
+],
+[
+"le",
+0.995
+],
+[
+"vrai",
+1.275
+],
+[
+"business",
+1.595
+],
+[
+"de",
+1.975
+],
+[
+"roblox",
+2.195
+]
+]
+},
+{
+"id": "09_02",
+"block": "VOIX_09",
+"text": "Des enfants qui créent les jeux.",
+"ss": 795.647,
+"to": 797.485,
+"words": [
+[
+"des",
+-0.007
+],
+[
+"enfants",
+0.193
+],
+[
+"qui",
+0.553
+],
+[
+"créent",
+0.773
+],
+[
+"les",
+1.073
+],
+[
+"jeux",
+1.233
+]
+]
+},
+{
+"id": "09_03",
+"block": "VOIX_09",
+"text": "Des enfants qui paient.",
+"ss": 797.485,
+"to": 798.867,
+"words": [
+[
+"des",
+0.075
+],
+[
+"enfants",
+0.235
+],
+[
+"qui",
+0.615
+],
+[
+"paient",
+0.955
+]
+]
+},
+{
+"id": "09_04",
+"block": "VOIX_09",
+"text": "Et au milieu, une monnaie dont Roblox fixe le prix dans les deux sens : à l'achat, et au rachat.",
+"ss": 798.867,
+"to": 805.406,
+"words": [
+[
+"et",
+-0.107
+],
+[
+"au",
+0.453
+],
+[
+"milieu",
+0.573
+],
+[
+"une",
+0.813
+],
+[
+"monnaie",
+1.493
+],
+[
+"dont",
+1.873
+],
+[
+"roblox",
+2.013
+],
+[
+"fixe",
+2.513
+],
+[
+"le",
+2.893
+],
+[
+"prix",
+3.013
+],
+[
+"dans",
+3.233
+],
+[
+"les",
+3.373
+],
+[
+"deux",
+3.493
+],
+[
+"sens",
+3.713
+],
+[
+"à",
+4.433
+],
+[
+"l",
+4.653
+],
+[
+"achat",
+4.773
+],
+[
+"et",
+5.073
+],
+[
+"au",
+5.573
+],
+[
+"rachat",
+5.713
+]
+]
+},
+{
+"id": "09_05",
+"block": "VOIX_09",
+"text": "Est-ce que ça veut dire qu'il ne faut pas créer sur Roblox ?",
+"ss": 805.406,
+"to": 808.214,
+"words": [
+[
+"est",
+0.054
+],
+[
+"ce",
+0.174
+],
+[
+"que",
+0.234
+],
+[
+"ça",
+0.314
+],
+[
+"veut",
+0.454
+],
+[
+"dire",
+0.554
+],
+[
+"qu",
+0.774
+],
+[
+"il",
+0.874
+],
+[
+"ne",
+0.914
+],
+[
+"faut",
+1.034
+],
+[
+"pas",
+1.174
+],
+[
+"créer",
+1.394
+],
+[
+"sur",
+1.654
+],
+[
+"roblox",
+1.834
+]
+]
+},
+{
+"id": "09_06",
+"block": "VOIX_09",
+"text": "Non.",
+"ss": 808.214,
+"to": 808.703,
+"words": [
+[
+"non",
+-0.034
+]
+]
+},
+{
+"id": "09_07",
+"block": "VOIX_09",
+"text": "Apprendre à faire des jeux, c'est génial.",
+"ss": 808.703,
+"to": 811.205,
+"words": [
+[
+"apprendre",
+0.257
+],
+[
+"à",
+0.517
+],
+[
+"faire",
+0.717
+],
+[
+"des",
+0.857
+],
+[
+"jeux",
+1.037
+],
+[
+"c",
+1.257
+],
+[
+"est",
+1.477
+],
+[
+"génial",
+1.537
+]
+]
+},
+{
+"id": "09_08",
+"block": "VOIX_09",
+"text": "Mais il faut le faire en connaissant les vraies règles, pas en croyant une promesse.",
+"ss": 811.205,
+"to": 815.442,
+"words": [
+[
+"mais",
+0.035
+],
+[
+"il",
+0.155
+],
+[
+"faut",
+0.295
+],
+[
+"le",
+0.435
+],
+[
+"faire",
+0.575
+],
+[
+"en",
+0.775
+],
+[
+"connaissant",
+0.935
+],
+[
+"les",
+1.355
+],
+[
+"vraies",
+1.535
+],
+[
+"règles",
+1.835
+],
+[
+"pas",
+2.195
+],
+[
+"en",
+2.675
+],
+[
+"croyant",
+2.815
+],
+[
+"une",
+3.195
+],
+[
+"promesse",
+3.255
+]
+]
+},
+{
+"id": "09_09",
+"block": "VOIX_09",
+"text": "Retiens juste ça : sur dix dollars dépensés en Robux, environ deux vont au créateur.",
+"ss": 815.442,
+"to": 821.364,
+"words": [
+[
+"retiens",
+0.058
+],
+[
+"juste",
+0.438
+],
+[
+"ça",
+0.678
+],
+[
+"sur",
+1.558
+],
+[
+"dix",
+1.718
+],
+[
+"dollars",
+1.978
+],
+[
+"dépensés",
+2.258
+],
+[
+"en",
+2.798
+],
+[
+"robux",
+2.898
+],
+[
+"environ",
+3.678
+],
+[
+"deux",
+4.058
+],
+[
+"vont",
+4.478
+],
+[
+"au",
+4.798
+],
+[
+"créateur",
+4.938
+]
+]
+},
+{
+"id": "09_10",
+"block": "VOIX_09",
+"text": "Tu as déjà dépensé combien en Robux ?",
+"ss": 821.364,
+"to": 823.605,
+"words": [
+[
+"tu",
+0.036
+],
+[
+"as",
+0.136
+],
+[
+"déjà",
+0.236
+],
+[
+"dépensé",
+0.436
+],
+[
+"combien",
+0.896
+],
+[
+"en",
+1.176
+],
+[
+"robux",
+1.416
+]
+]
+},
+{
+"id": "09_11",
+"block": "VOIX_09",
+"text": "Dis-le en commentaire.",
+"ss": 823.605,
+"to": 824.965,
+"words": [
+[
+"dis",
+-0.045
+],
+[
+"le",
+0.195
+],
+[
+"en",
+0.315
+],
+[
+"commentaire",
+0.435
+]
+]
+},
+{
+"id": "09_12",
+"block": "VOIX_09",
+"text": "Et abonne-toi pour la prochaine enquête : l'argent derrière ce que tout le monde connaît.",
+"ss": 824.965,
+"to": 829.649,
+"words": [
+[
+"et",
+0.115
+],
+[
+"abonne",
+0.135
+],
+[
+"toi",
+0.395
+],
+[
+"pour",
+0.615
+],
+[
+"la",
+0.795
+],
+[
+"prochaine",
+0.915
+],
+[
+"enquête",
+1.255
+],
+[
+"l",
+2.155
+],
+[
+"argent",
+2.335
+],
+[
+"derrière",
+2.675
+],
+[
+"ce",
+3.075
+],
+[
+"que",
+3.435
+],
+[
+"tout",
+3.575
+],
+[
+"le",
+3.815
+],
+[
+"monde",
+3.895
+],
+[
+"connaît",
+4.035
+]
+]
+}
+]
+}
